@@ -1328,4 +1328,257 @@ The **Ardhi gallery** record appears twice inside **Museums and Galleries**. The
 
 This is treated as a duplicate rather than a separate offering.
 
+### 5.5 Places with no practical record
+
+Twenty-five place entries have only a name and an image. They have no location label, no opening or closing time, no price, no reasons to visit, no tips, no hacks and no direction. A customer who reached one of their pages would see the place name over an image and nothing else.
+
+| # | Place | Activity | Category | Location recorded | Price | What the customer can learn |
+|---|---|---|---|---|---|---|
+| 1 | **Lamu Festival** | Cultural Festival | Culture and Heritage | No | Not disclosed | Name and image only |
+| 2 | **Summertides** | Cultural Festival | Culture and Heritage | No | Not disclosed | Name and image only |
+| 3 | **Turkana Festival** | Cultural Festival | Culture and Heritage | No | Not disclosed | Name and image only |
+| 4 | **Motorcross** | Adrenalin Activities | Nature and Adventure | No | Not disclosed | Name and image only |
+| 5 | **Paragliding** | Adrenalin Activities | Nature and Adventure | No | Not disclosed | Name and image only |
+| 6 | **Skateboarding** | Adrenalin Activities | Nature and Adventure | No | Not disclosed | Name and image only |
+| 7 | **Ngare ndare canopy walk** | Nature activities | Nature and Adventure | No | Not disclosed | Name and image only |
+| 8 | **Tree planting** | Nature activities | Nature and Adventure | No | Not disclosed | Name and image only |
+| 9 | **Botanical gardens** | Nature activities | Nature and Adventure | No | Not disclosed | Name and image only |
+| 10 | **IBIS-STYLES** | Hotels And Restaurants | Urban Exploration | No | Not disclosed | Name and image only |
+| 11 | **Kempinski** | Hotels And Restaurants | Urban Exploration | No | Not disclosed | Name and image only |
+| 12 | **Alloy bar and restaurant** | Hotels And Restaurants | Urban Exploration | No | Not disclosed | Name and image only |
+| 13 | **ALCHEMIST** | Nightlife | Urban Exploration | No | Not disclosed | Name and image only |
+| 14 | **THE MIST** | Nightlife | Urban Exploration | No | Not disclosed | Name and image only |
+| 15 | **UNSEEN NAIROBI** | Nightlife | Urban Exploration | No | Not disclosed | Name and image only |
+| 16 | **Dance** | Health Exercises | Relaxation and Wellness | No | Not disclosed | Name and image only |
+| 17 | **Meditation** | Health Exercises | Relaxation and Wellness | No | Not disclosed | Name and image only |
+| 18 | **WINGTSUN KUNG FU** | Health Exercises | Relaxation and Wellness | No | Not disclosed | Name and image only |
+| 19 | **Karura** | Nature Walks | Relaxation and Wellness | No | Not disclosed | Name and image only |
+| 20 | **Chyulu caves** | Nature Walks | Relaxation and Wellness | No | Not disclosed | Name and image only |
+| 21 | **Oloolua nature trail** | Nature Walks | Relaxation and Wellness | No | Not disclosed | Name and image only |
+| 22 | **Ayiras paint and sip** | Relaxation Activities | Relaxation and Wellness | No | Not disclosed | Name and image only |
+| 23 | **Spa** | Relaxation Activities | Relaxation and Wellness | No | Not disclosed | Name and image only |
+| 24 | **L.victoria boat rides** | Relaxation Activities | Relaxation and Wellness | No | Not disclosed | Name and image only |
+| 25 | **Lamu boat rides** | Relaxation Activities | Relaxation and Wellness | No | Not disclosed | Name and image only |
+
+For these entries, the platform does not disclose where the place is, when it is open, what it costs, whether it is free, whether it needs to be booked, who operates it, what the experience includes, or any suitability or safety information.
+
+### 5.6 Named packages and third-party offers
+
+The catalogue contains four **Mt Kenya** package tiers and four **Outdoorer** offers mentioned in advice text. None of them can be bought through Hairyblo.
+
+| Offering | Exact name as written | Where it appears | Price | Currency | Duration | Stated inclusions | How a customer obtains it |
+|---|---|---|---|---|---|---|---|
+| 1 | **3 Day Package** | **Mt Kenya** place record | 1,290 citizen / 156 non-citizen | KES / USD | 3 days | Not stated | Not through Hairyblo |
+| 2 | **4 Day Package** | **Mt Kenya** place record | 1,720 citizen / 208 non-citizen | KES / USD | 4 days | Not stated | Not through Hairyblo |
+| 3 | **5 Day Package** | **Mt Kenya** place record | 2,150 citizen / 260 non-citizen | KES / USD | 5 days | Not stated | Not through Hairyblo |
+| 4 | **6 Day Package** | **Mt Kenya** place record | 2,580 citizen / 312 non-citizen | KES / USD | 6 days | Not stated | Not through Hairyblo |
+| 5 | **Outdoorer day trip package** | **Longonot** hacks | 4,000 | Ksh | Day trip | “a ride to/from Mt. Longonot and a guided hike” | Direct with Outdoorer; no link or contact given |
+| 6 | **Outdoorer day trip package** | **Sleeping Warrior** hacks | 4,000 | Ksh | Day trip | “transportation and a guided hike” | Direct with Outdoorer; no link or contact given |
+| 7 | **Outdoorer day trip package** | **Mt Kenya** hacks | 15,000 | Ksh | Described as a “day trip” | “transportation, a guided hike, and meals” | Direct with Outdoorer; no link or contact given |
+| 8 | **Outdoorer package** | **My Kilimanjaro** hacks | 200,000 | Ksh | Not stated | “transportation, guided trek, meals, and accommodation” | Direct with Outdoorer; no link or contact given |
+
+**Important observations**
+
+- The **Mt Kenya** tiers are the only offerings that look like a conventional package with a duration and a price.
+- Their inclusions are not described. A customer cannot tell whether park fees, guides, porters, food, accommodation, transport or equipment are included.
+- The **Outdoorer** offers are not products on Hairyblo. They are sentences inside **Hacks**. There is no link, no contact detail, no availability, no booking control and no disclosure of Hairyblo's relationship with Outdoorer.
+- The **Mt Kenya** “day trip” at Ksh 15,000 conflicts with the multi-day framing of the **Mt Kenya** packages. It may refer to a different product, but the platform does not explain the difference.
+- No other place has a named package. The 25 places without records have no offers at all.
+
+### 5.7 Free experiences
+
+| Place | Citizen price | Non-citizen price | How it is displayed |
+|---|---|---|---|
+| **Nairobi contemporary art gallery** | KES 0 adult, KES 0 child | USD 0 adult, USD 0 child | Zero amounts under **Pricings** |
+| **Ardhi gallery** | KES 0 adult, KES 0 child | USD 0 adult, USD 0 child | Zero amounts under **Pricings** |
+
+The platform never uses the word **Free** for these places. It shows **0**. A customer could reasonably read that as missing data rather than free entry.
+
+The **Hacks** for both galleries add that “many events and exhibitions are free or have a minimal entry fee”. This is a general statement, not a list of specific free events.
+
+No other free experience is documented. There is no free package, free trial, free guide download, newsletter incentive or loyalty benefit.
+
+### 5.8 Eligibility and requirements
+
+The only eligibility structure in the catalogue is price categories:
+
+| Visitor category | Where it appears | What it means | What is not stated |
+|---|---|---|---|
+| **Citizens** | All seven detailed places | A lower price tier, presumably for Kenyan citizens | What proof is required; whether residency is enough |
+| **East Africans** | **Fort Jesus** only | A middle price tier | Which countries qualify; what proof is required |
+| **Non-citizens** | **Longonot**, **Mt Kenya**, **My Kilimanjaro**, the two galleries and **Fort Jesus** | A higher price tier, usually in USD | Whether foreign residents qualify; what proof is required |
+| **Adult** | All priced places | Standard ticket | Age threshold |
+| **Child** | All priced places | Reduced ticket | Age range; height or student conditions |
+
+No place states a minimum age, a maximum age, a fitness requirement that must be met, a medical certificate requirement, a guided-tour requirement, a group-size requirement, a dress code, a permit or visa requirement, a booking lead time or a cancellation window.
+
+The tips describe fitness levels for the hikes as “moderate” or “moderate to high”, but these are advice, not conditions of entry.
+
+### 5.9 Customisation, add-ons and upgrades
+
+There is no customisation, add-on or upgrade mechanism anywhere in Hairyblo.
+
+| Possible customisation | Available? | Evidence |
+|---|---|---|
+| Choose a date | No | No date selector or availability calendar |
+| Choose a time | No | Only opening and closing times are shown |
+| Choose a group size | No | No group-size control |
+| Add a guide | No | Guides are mentioned in advice, not offered as an option |
+| Add transport | No | Transport is mentioned only inside Outdoorer offers |
+| Add accommodation | No | Accommodation is mentioned only inside the Kilimanjaro Outdoorer offer |
+| Add meals | No | Meals are mentioned only inside Outdoorer offers |
+| Choose a route | No | Routes are mentioned in tips but not selectable |
+| Choose a room type | No | No accommodation product exists |
+| Add insurance | No | Not mentioned |
+| Add equipment rental | No | Not mentioned |
+| Upgrade a ticket | No | No ticket types beyond adult and child |
+| Buy a gift card | No | Not present |
+| Apply a promo code | No | No checkout or promo field |
+
+The only variation in the catalogue is the **Mt Kenya** 3, 4, 5 and 6 Day Package tiers. They differ by duration and price. The platform does not say what changes between them beyond the number of days.
+
+### 5.10 Restrictions and exclusions
+
+| Topic | What the platform states | What is missing |
+|---|---|---|
+| Age | Adult and child prices | Age ranges |
+| Residency | Citizen, East African and non-citizen prices | Proof requirements |
+| Fitness | Tips describe moderate or moderate-to-high difficulty | Minimum fitness or health declaration |
+| Weather | Tips give best months and times of day | Closure or cancellation rules for bad weather |
+| Equipment | Tips list what to pack | Rental or mandatory equipment rules |
+| Guides | Hacks recommend guides | Whether guides are mandatory or included |
+| Transport | Direction notes explain how to reach places | Whether transport is provided |
+| Accommodation | Only the Kilimanjaro Outdoorer mention includes accommodation | Standards, room types, included nights |
+| Meals | Only Outdoorer mentions include meals | Dietary options, number of meals |
+| Park rules | None | Rules on litter, drones, fires, wildlife, photography |
+| Safety | Tips mention hydration and altitude | Emergency contacts, evacuation, insurance |
+| Cancellation | None | Any cancellation or refund rights |
+| Liability | None | Responsibility for injury, loss or delay |
+
+### 5.11 How customers obtain a package
+
+**A customer cannot obtain a package through Hairyblo.** The platform provides no mechanism.
+
+| Attempted path | What happens |
+|---|---|
+| Browse to a category and choose an activity | The category page shows **“Loading...”** forever. |
+| Open a place record | Not possible through the interface. |
+| Press **Start your adventure** | Returns to the activity description; does not start a booking. |
+| Look for a **Book**, **Buy**, **Reserve**, **Add to cart** or **Checkout** button | No such button exists on any page. |
+| Look for a price for a Hairyblo service | No price exists. |
+| Look for a contact email or phone number | None is displayed. |
+| Use the contact form | The message is discarded and the page reloads. |
+| Follow a social link | The icons are invisible; the links point to Wildnow Foundation. |
+| Contact the venue directly | The platform provides no venue contact details, only a location description and, for seven places, a direction note that is not displayed. |
+
+The only practical way to act on the catalogue would be for a customer to identify a place, search for it independently, and contact the venue or a third-party operator such as **Outdoorer** outside Hairyblo. Hairyblo does not support, track or confirm that transaction.
+
+### 5.12 Currency and price presentation
+
+| Topic | Finding |
+|---|---|
+| Currencies used | **KES** and **USD** in price tables; **Ksh** in hack text |
+| Currency selector | None |
+| Exchange rate | Not stated |
+| Tax or VAT | Not stated |
+| Service fee | Not stated |
+| Booking fee | Not stated |
+| Date of prices | Not stated |
+| Validity period | Not stated |
+| Price per person or per group | Not stated |
+| Child definition | Not stated |
+| Discounts | Only a general mention of possible student and group discounts at **Fort Jesus** |
+| Promo codes | None |
+| Free label | Not used; zero amounts are shown instead |
+
+**Currency inconsistencies**
+
+- **Longonot**, **Mt Kenya** and **My Kilimanjaro** use **KES** for citizens and **USD** for non-citizens.
+- **Fort Jesus** uses **KES** for citizens, East Africans and non-citizens.
+- The galleries use **KES** and **USD**, both at zero.
+- The hacks use **Ksh** rather than **KES**.
+- The **My Kilimanjaro** citizen adult price is **KES 9,065**, while the non-citizen adult price is **USD 70**. The two are not presented with an exchange rate, so they cannot be compared directly.
+
+---
+
+## 6. Package comparison
+
+### 6.1 Category comparison
+
+| Category | Focus | Audience named in the copy | Activities | Place entries | Detailed records | Priced places | Bookable through Hairyblo |
+|---|---|---|---|---|---|---|---|
+| **Culture and Heritage** | History, museums, festivals, hiking, heritage sites | “Kenyan explorers” | 3 | 11 | 7 entries, 6 unique | 5 paid places and 2 free galleries | No |
+| **Nature and Adventure** | Adrenaline sports and nature experiences | “Thrill-seekers”, “nature lovers” | 2 | 6 | 0 | 0 | No |
+| **Urban Exploration** | City life, hotels, restaurants, nightlife | “Kenyan Gen Z explorers” | 2 | 6 | 0 | 0 | No |
+| **Relaxation and Wellness** | Exercise, nature walks, spa, boat rides | “Peace-seekers” | 3 | 10 | 0 | 0 | No |
+
+**What the comparison shows**
+
+- **Culture and Heritage** is the only category with practical records, prices and packages.
+- **Nature and Adventure**, **Urban Exploration** and **Relaxation and Wellness** are names and images only.
+- The four categories are not balanced: one is deep, three are thin.
+- No category is bookable.
+
+### 6.2 Priced offering comparison
+
+| Place | Price basis | Lowest adult price | Highest adult price | Currency | Duration | Inclusions stated | Bookable |
+|---|---|---|---|---|---|---|---|
+| **Longonot** | Citizen and non-citizen | 300 | 26 (non-citizen) | KES / USD | Not stated; tips suggest a day trip | No | No |
+| **Sleeping Warrior** | Citizen only | 1,200 | 1,200 | KES | Not stated; tips suggest a day hike | No | No |
+| **Mt Kenya** | Citizen and non-citizen, four tiers | 1,290 | 2,580 (citizen) / 312 (non-citizen) | KES / USD | 3 to 6 days | No | No |
+| **My Kilimanjaro** | Citizen and non-citizen | 9,065 | 70 (non-citizen) | KES / USD | Not stated; multi-day implied | No | No |
+| **Nairobi contemporary art gallery** | Citizen and non-citizen | 0 | 0 | KES / USD | Tips suggest 1-2 hours | Free entry implied | No |
+| **Ardhi gallery** | Citizen and non-citizen | 0 | 0 | KES / USD | Tips suggest 1-2 hours | Free entry implied | No |
+| **Fort Jesus** | Citizen, East African and non-citizen | 200 | 1,200 | KES | Tips suggest 2-3 hours | No | No |
+
+The lowest and highest figures are not like-for-like: some are adult day-entry prices, some are multi-day package prices, and two are zero. The table is a map of what is disclosed, not a ranking.
+
+### 6.3 Mt Kenya tier comparison
+
+| Tier | Citizen price (KES) | Non-citizen price (USD) | Difference from previous tier | Duration | Inclusions |
+|---|---|---|---|---|---|
+| **3 Day Package** | 1,290 | 156 | — | 3 days | Not stated |
+| **4 Day Package** | 1,720 | 208 | +430 KES / +52 USD | 4 days | Not stated |
+| **5 Day Package** | 2,150 | 260 | +430 KES / +52 USD | 5 days | Not stated |
+| **6 Day Package** | 2,580 | 312 | +430 KES / +52 USD | 6 days | Not stated |
+
+Each additional day adds exactly **KES 430** or **USD 52** to the recorded price. The platform does not explain what the extra day buys, whether it is a rest day, an acclimatisation day or a different route.
+
+### 6.4 Free versus paid
+
+| Group | Places | What the customer sees | What is missing |
+|---|---|---|---|
+| Free | **Nairobi contemporary art gallery**, **Ardhi gallery** | Zero prices for adult and child | The word **Free**; what is included; event prices |
+| Paid | **Longonot**, **Sleeping Warrior**, **Mt Kenya**, **My Kilimanjaro**, **Fort Jesus** | Entry fees or package tiers | Inclusions, duration, availability, booking |
+| Unknown | 25 places without records | Name and image only | Everything practical |
+
+### 6.5 What cannot be compared
+
+A customer cannot make a reliable like-for-like comparison because the platform does not disclose what each price includes, whether prices are per person or per group, whether taxes are included, whether prices are current, whether a place is available on a chosen date, whether a guide or transport is included, how long a ticket is valid, what the cancellation terms are, what other customers thought, how the place is rated, whether the operator is licensed or insured, or whether Hairyblo earns a commission.
+
+### 6.6 How the offerings relate to one another
+
+```text
+Category
+  └── Activity
+        └── Place entry
+              ├── Prices (entry fee or package tiers)
+              ├── Timings
+              ├── Why visit
+              ├── Tips
+              ├── Hacks (may mention third-party packages)
+              └── Direction (recorded, not displayed)
+```
+
+Examples:
+
+- **Culture and Heritage** contains **Hiking**, which contains **Longonot**, **Sleeping Warrior**, **Mt Kenya** and **My Kilimanjaro**.
+- **Culture and Heritage** also contains **Museums and Galleries**, which contains **Nairobi contemporary art gallery**, **Ardhi gallery**, **Fort Jesus** and a duplicate **Ardhi gallery**.
+- **Culture and Heritage** also contains **Cultural Festival**, which contains **Lamu Festival**, **Summertides** and **Turkana Festival**, all without practical records.
+- **Nature and Adventure** contains **Adrenalin Activities** and **Nature activities**, with three places each and no records.
+- **Urban Exploration** contains **Hotels And Restaurants** and **Nightlife**, with three places each and no records.
+- **Relaxation and Wellness** contains **Health Exercises**, **Nature Walks** and **Relaxation Activities**, with ten places in total and no records.
+
+A place belongs to exactly one activity and one category in the catalogue. There is no cross-listing, no tagging, no related-place link and no way to combine places into a custom itinerary or package.
+
 <!-- APPEND -->
