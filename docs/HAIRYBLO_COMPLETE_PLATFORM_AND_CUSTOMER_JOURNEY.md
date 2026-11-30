@@ -1581,4 +1581,296 @@ Examples:
 
 A place belongs to exactly one activity and one category in the catalogue. There is no cross-listing, no tagging, no related-place link and no way to combine places into a custom itinerary or package.
 
+---
+
+## 7. Complete first-time customer journey
+
+This section follows a customer who has never visited Hairyblo. It documents the journey as it actually happens, not as it might be designed.
+
+### Stage 1: Discovering Hairyblo
+
+| Question | Answer |
+|---|---|
+| **What the customer sees** | A black page with a brief yellow-line preloader, then a full-screen video of the word **HAIRYBLO** carved in stone, the tagline **“Travel Smarter, Experience Deeper!”**, and a fixed header with six items. |
+| **What the customer needs to do** | Nothing is mandatory. They can scroll, use the header, or leave. |
+| **Information they must provide** | None. |
+| **Choices they must make** | Whether to scroll, open **DESTINATIONS**, read **ABOUT US**, read **WHAT WE DO**, or go to **GET IN TOUCH**. |
+| **What happens after each action** | The page scrolls smoothly to the chosen section; the two videos loop; the statistic counters animate when reached. |
+| **Next page or step** | The **Destinations** section, or a category through the **DESTINATIONS** dropdown. |
+| **What could prevent them from proceeding** | There is no call to action in the hero. The site does not say whether it sells trips, guides or nothing at all. The preloader delays the content by about two seconds. On mobile, the **Culture and Heritage** tile is hidden behind the **Nature and Adventure** tile. On desktop, two category headings are clipped. |
+
+**What the homepage communicates:** a first-time visitor learns that Hairyblo is about deeper travel experiences, that it curates “the coolest spots”, that it values culture, nature, city life and wellness, and that it has a social following. They do not learn what they can buy, what it costs, or how to get a package.
+
+### Stage 2: Exploring offerings
+
+| Question | Answer |
+|---|---|
+| **What the customer sees** | Four large photographic tiles: **Culture and Heritage**, **Nature and Adventure**, **Urban Exploration** and **Relaxation and Wellness**. The **DESTINATIONS** dropdown lists the same four names. |
+| **What the customer needs to do** | Choose a category by clicking a tile or a dropdown item. |
+| **Information they must provide** | None. |
+| **Choices they must make** | One of four categories. |
+| **What happens after each action** | The dropdown opens on hover; clicking a category opens its page. |
+| **Next page or step** | The category page. |
+| **What could prevent them from proceeding** | The tiles carry no descriptions, no place counts, no prices and no indication of what is inside. There is no search and no filter. The **Culture and Heritage** heading is off-screen on desktop and its tile is hidden on mobile. The **Urban Exploration** heading is above the visible tile on desktop. A customer cannot compare categories on this page. |
+
+**How pricing and benefits are discovered:** they are not discovered at this stage. No price appears on the homepage. The only pricing information in the whole platform sits inside seven place records, which are not reachable.
+
+**How a customer decides which category suits them:** from the four names and the four images. There is no supporting information — no sample places, no duration, no cost, no difficulty, no audience note. The category descriptions appear only after the click, on the category page.
+
+### Stage 3: Selecting a package
+
+| Question | Answer |
+|---|---|
+| **What the customer sees** | The category title, for example **Culture and Heritage in Kenya**, its description, and then the word **“Loading...”**. |
+| **What the customer needs to do** | Wait for activity cards to appear. |
+| **Information they must provide** | None. |
+| **Choices they must make** | None; no activity, place, tier, size, quantity or variation is offered. |
+| **What happens after each action** | Nothing. The page remains on **“Loading...”** indefinitely. There is no spinner, progress indicator, retry button or error message. |
+| **Next page or step** | None. The journey stops here. |
+| **What could prevent them from proceeding** | The catalogue never loads. There is no fallback, no alternative list, no contact prompt and no explanation. The **HOME** item remains highlighted, which may make the customer think they are still on the homepage. |
+
+**What selection would look like if the catalogue loaded:** choose a category → see activity cards such as **Hiking** or **Museums and Galleries** → click **View More** → see the activity page with its places → press **See locations** → choose a place → read its fees, timings, tips and hacks. Even in that sequence, there is no step where the customer selects a package. The place page is read-only. **“Start your adventure”** only returns to the description. There is no **Book**, **Buy** or **Reserve** control.
+
+### Stage 4: Registration and authentication
+
+| Question | Answer |
+|---|---|
+| **What the customer sees** | No registration prompt, no login link, no account menu and no guest-checkout option. |
+| **What the customer needs to do** | Nothing, because no account is required or possible. |
+| **Information they must provide** | None. |
+| **Choices they must make** | None. |
+| **What happens after each action** | Nothing. There is no registration page, no login page and no password recovery. |
+| **Next page or step** | None. |
+| **What could prevent them from proceeding** | There is no account system at all. The absence does not block browsing, but it also provides no saved details, no order history and no way to return to a selection. |
+
+Authentication does not interrupt the journey because authentication does not exist. A customer can browse anonymously, but there is nothing to authenticate for.
+
+### Stage 5: Package configuration and order details
+
+| Question | Answer |
+|---|---|
+| **What the customer sees** | No configuration form, no booking form and no order-details form. |
+| **What the customer needs to do** | Nothing, because no package can be selected. |
+| **Information they must provide** | None. |
+| **Choices they must make** | None. |
+| **What happens after each action** | Nothing. |
+| **Next page or step** | None. |
+| **What could prevent them from proceeding** | There is no package to configure. There is no field for name, email, phone, date, group size, pickup point, dietary needs, fitness level, measurements or special instructions. |
+
+The platform never asks a customer for full name, email address, phone number, travel date, number of travellers, adult or child breakdown, pickup or meeting point, dietary requirements, medical or accessibility needs, emergency contact, billing address or any other order detail.
+
+### Stage 6: Checkout and payment
+
+| Question | Answer |
+|---|---|
+| **What the customer sees** | No checkout page, no order summary, no price total, no payment method and no payment instructions. |
+| **What the customer needs to do** | Nothing, because there is no checkout. |
+| **Information they must provide** | None. |
+| **Choices they must make** | None. |
+| **What happens after each action** | Nothing. |
+| **Next page or step** | None. |
+| **What could prevent them from proceeding** | There is no transaction capability. No payment can succeed or fail because no payment can be started. |
+
+The only money references in the platform are informational entry fees and package tiers. They are not connected to any payment process.
+
+### Stage 7: Confirmation
+
+| Question | Answer |
+|---|---|
+| **What the customer sees** | No confirmation page, no order reference, no booking status and no “thank you” message. |
+| **What the customer needs to do** | Nothing. |
+| **Information they must provide** | None. |
+| **Choices they must make** | None. |
+| **What happens after each action** | Nothing. |
+| **Next page or step** | None. |
+| **What could prevent them from proceeding** | No purchase or booking can be completed, so there is nothing to confirm. |
+
+The contact form does not confirm either. When **Submit** is pressed, the page reloads with no success message and the fields are cleared.
+
+### Stage 8: After obtaining the package
+
+| Question | Answer |
+|---|---|
+| **What the customer sees** | Nothing, because no package can be obtained. |
+| **What the customer needs to do** | Nothing. |
+| **Information they must provide** | None. |
+| **Choices they must make** | None. |
+| **What happens after each action** | Nothing. |
+| **Next page or step** | None. |
+| **What could prevent them from proceeding** | There is no order to track, no booking to manage, no ticket to download, no confirmation to show and no support channel to use. |
+
+There is no order history, booking management, cancellation or modification, refund request, support ticket, live chat, email confirmation, SMS confirmation, calendar invitation, digital ticket or voucher, check-in process, or post-trip feedback.
+
+### Alternative paths for a first-time customer
+
+| Path | What happens |
+|---|---|
+| Header **DESTINATIONS** → dropdown item | Category page → **“Loading...”** |
+| Header **DESTINATIONS** → click the label | Scrolls to the four tiles on the homepage |
+| Category tile | Category page → **“Loading...”** |
+| Direct link to a category | Category page → **“Loading...”** |
+| Direct link to an activity | Blank page with no header and no message |
+| Direct link to a place | Header and **“Location:”** only |
+| Unknown address | Header only; no 404 message |
+| **GET IN TOUCH** → form → **Submit** | Page reloads; message is lost |
+| Hero social icon | Invisible; no usable destination |
+| Contact social icon | Invisible; would open a Wildnow Foundation profile |
+| Mobile hamburger | Opens the menu; selecting a section leaves the menu open |
+| Browser back button | Returns to the previous page |
+| Refresh on an inner page | Loses the page content; blank or empty state |
+
+### Illustrative example: Amina's first visit
+
+Amina sees a link to Hairyblo in a friend's message. She has never heard of it.
+
+1. She opens the site. A black screen with a yellow line appears for about two seconds.
+2. The homepage appears with a video of the Hairyblo name in stone and the line **“Travel Smarter, Experience Deeper!”**
+3. She scrolls. She reads **About** and **What We Do**, which promise curated lists, guides, videos, reviews and useful links.
+4. She reaches the four category tiles. She likes culture, so she clicks **Culture and Heritage**.
+5. The page shows **Culture and Heritage in Kenya** and a paragraph about Kenya's traditions, history and cultural landmarks.
+6. Below the paragraph, she sees **“Loading...”**.
+7. She waits. Nothing changes.
+8. She scrolls. There is nothing else.
+9. She tries the **DESTINATIONS** menu and chooses **Nature and Adventure**. The same thing happens: description, then **“Loading...”**.
+10. She goes back to the homepage and tries **GET IN TOUCH**.
+11. She fills in **Name**, **Subject** and **Message**, asking how to book the Longonot hike.
+12. She presses **Submit**. The page reloads. The fields are empty. No message appears.
+13. She looks for an email address or phone number. There is none.
+14. She leaves the site without obtaining a package.
+
+This is the complete first-time journey as the platform currently implements it.
+
+---
+
+## 8. Complete returning customer journey
+
+### 8.1 What “returning” means on Hairyblo
+
+A returning customer is someone who has visited before. Hairyblo does not recognise them. There is no account, no saved session, no “welcome back” message, no recently viewed list, no saved category, no saved place and no order history. The returning experience is identical to the first-time experience.
+
+### 8.2 Entry points for a returning customer
+
+| Entry point | What the customer sees | What they can do |
+|---|---|---|
+| Home page | The same homepage | Repeat the first-time journey |
+| Bookmark to a category | Category title and description, then **“Loading...”** | Nothing further |
+| Bookmark to an activity | Blank page | Nothing |
+| Bookmark to a place | Header and **“Location:”** | Nothing |
+| Search result to the homepage | The same homepage | Repeat the first-time journey |
+| Search result to a category | Category page → **“Loading...”** | Nothing further |
+| Shared social link | The homepage or a category page | Same limits |
+| Browser history | The last page visited | Same limits |
+
+### 8.3 First-time versus returning experience
+
+| Aspect | First-time visitor | Returning customer |
+|---|---|---|
+| Recognition | None | None |
+| Welcome message | None | None |
+| Saved category | None | None |
+| Saved places | None | None |
+| Recently viewed | None | None |
+| Account | None | None |
+| Order history | None | None |
+| Booking management | None | None |
+| Personalised content | None | None |
+| Faster checkout | No checkout | No checkout |
+| Loyalty or rewards | None | None |
+| Notifications | None | None |
+| Support history | None | None |
+
+There is no difference between the two journeys because the platform has only one state: anonymous visitor.
+
+### 8.4 Illustrative example: Daniel returns
+
+Daniel visited Hairyblo last week and bookmarked the **Culture and Heritage** page, intending to come back and book the **Longonot** hike.
+
+1. He opens the bookmark. The page shows **Culture and Heritage in Kenya** and **“Loading...”**.
+2. He waits. Nothing changes.
+3. He goes to the homepage and opens **DESTINATIONS** → **Culture and Heritage**. The same **“Loading...”** appears.
+4. He tries to find a login or account link, in case his previous visit was saved. There is none.
+5. He tries **GET IN TOUCH**. The form reloads without sending.
+6. He leaves and searches for Longonot independently.
+
+Daniel's return adds no value because the platform did not retain anything from his first visit and cannot complete the task he came back for.
+
+### 8.5 What would make the returning journey different
+
+Nothing on the current platform. A different returning journey would require, at minimum, a way to recognise the customer, a saved selection or account, a working catalogue, a booking or purchase record, and a confirmation or order history. None of these exists.
+
+---
+
+## 9. Package acquisition: step-by-step guide
+
+### 9.1 The actual step-by-step path
+
+This is the real path a customer takes today. It stops at step 5.
+
+| Step | Customer action | What should happen | What actually happens | Can the customer proceed? |
+|---|---|---|---|---|
+| 1 | Discover Hairyblo through a link, search result or social post | Understand what Hairyblo offers | Homepage loads with a brand video and tagline | Yes |
+| 2 | Read the homepage | See a clear route to packages | No package call to action; four category tiles are the only route | Yes, but without guidance |
+| 3 | Open **DESTINATIONS** | See categories or a destination list | Four category tiles or a four-item dropdown | Yes |
+| 4 | Choose a category | See activities and places | Category page opens with title and description | Yes |
+| 5 | Wait for the activity list | See activity cards with **View More** | **“Loading...”** appears and never resolves | **No** |
+| 6 | Open an activity | See the activity page | No activity card exists to click | **No** |
+| 7 | Choose a place | See the place page | No place link exists | **No** |
+| 8 | Read the package or fee | See price, inclusions and conditions | No place page is reachable | **No** |
+| 9 | Select a package | Add it to a basket or start a booking | No selection control exists | **No** |
+| 10 | Provide customer details | Complete a booking form | No form exists | **No** |
+| 11 | Pay | Choose a payment method and pay | No checkout or payment exists | **No** |
+| 12 | Receive confirmation | Get a reference, email or ticket | No confirmation exists | **No** |
+| 13 | Manage the booking | Change, cancel or contact support | No account or support exists | **No** |
+
+### 9.2 The shortest possible path today
+
+1. Open the homepage.
+2. Open **DESTINATIONS**.
+3. Choose any category.
+4. See **“Loading...”**.
+5. Leave, or try the contact form, which does not deliver a message.
+
+That is the entire acquisition path. There is no package at the end.
+
+### 9.3 The intended path if the catalogue were available
+
+This path is reconstructed from the platform's design and content. **It is not currently possible.** It is included so that the intended product shape is documented.
+
+1. Open the homepage.
+2. Choose a category from the four tiles or the **DESTINATIONS** menu.
+3. Browse activity cards such as **Hiking** or **Museums and Galleries**.
+4. Click **View More** on an activity.
+5. Read the activity description.
+6. Press **See locations**.
+7. Choose a place from the **LOCATIONS** list or the highlight strip.
+8. Read the place's **Location**, **Timings**, **Pricings**, **Hacks**, **Tips** and **Why visit**.
+9. Decide whether to visit.
+10. Look for a way to book or buy.
+
+At step 10, the path stops again. There is no booking or purchase control. The customer would have to find the venue or the third-party operator independently.
+
+### 9.4 What is missing at each step of the intended path
+
+| Step | Missing element |
+|---|---|
+| Category selection | No description, price or place count on the tile |
+| Activity browsing | No search, filter or sort |
+| Activity page | No booking control |
+| Place page | No inclusions, availability, contact details or map |
+| Decision | No comparison tool, reviews or ratings |
+| Booking | No form, date picker, group size or customer details |
+| Payment | No checkout, payment method or receipt |
+| Confirmation | No reference, email, ticket or voucher |
+| Aftercare | No account, cancellation, refund or support |
+
+### 9.5 What a customer would need to do to obtain a similar experience outside Hairyblo
+
+1. Identify a place from the catalogue.
+2. Note its name and location.
+3. Search for the place or operator independently.
+4. Contact the venue or operator directly.
+5. Arrange transport, payment and confirmation outside Hairyblo.
+
+Hairyblo does not provide the venue's phone number, email address, website link or booking link. For seven places it provides a direction note, but that note is not displayed on the page. The customer is therefore dependent on external search even for the information Hairyblo has recorded.
+
 <!-- APPEND -->
