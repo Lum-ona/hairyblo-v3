@@ -939,4 +939,217 @@ Each record includes:
 - **How it is obtained** — whether Hairyblo sells or books it.
 - **Conditions** — eligibility or requirements stated by the platform.
 
+#### 5.4.1 Longonot
+
+| Item | Detail |
+|---|---|
+| **Place name** | **Longonot** |
+| **Category** | **Culture and Heritage** |
+| **Activity** | **Hiking** |
+| **Location label** | **Mount Longonot national park** |
+| **Opening time** | **6:00am** |
+| **Closing time** | **6:00pm** |
+| **Practical detail** | Full record |
+| **Live reachability** | Not reachable; category page is stuck on **“Loading...”** |
+
+**Prices**
+
+| Visitor category | Currency | Adult | Child |
+|---|---|---|---|
+| Citizens | KES | 300 | 215 |
+| Non-citizens | USD | 26 | 17 |
+
+**Why visit**
+
+- **Epic Views:** “Climb to the top for jaw-dropping panoramic views of the Great Rift Valley and the crater. Perfect for those Insta-worthy shots!”
+- **Adventure Awaits:** “Get your adrenaline pumping with a challenging hike up an active stratovolcano. It's a workout and an adventure rolled into one!”
+- **Nature's Playground:** “Encounter diverse wildlife, lush vegetation, and unique volcanic terrain. Nature lovers, this is your paradise.”
+- **Escape the City:** “Only a short drive from Nairobi, it's the ideal getaway from the hustle and bustle. Perfect for a day trip or weekend escape.”
+- **Unforgettable Experiences:** “Create lasting memories with friends or solo. Whether you're hiking, camping, or just soaking in the views, Mt. Longonot offers something for everyone.”
+
+**Tips**
+
+- **Best Time to Visit:** Early morning to beat the heat and crowds.
+- **What to Pack:** Water, snacks, sturdy hiking boots, sunscreen, and a camera.
+- **Fitness Level:** Moderate. Be prepared for a steep but rewarding climb.
+- **Travel Light:** Keep your pack light and essentials-only for an easier hike.
+- **Stay Hydrated:** Bring plenty of water – at least 2-3 liters per person.
+
+**Hacks**
+
+- **Start Early:** Arrive by 6 AM to catch the sunrise and enjoy cooler temperatures.
+- **Guided Tours:** Enhance your experience with a local guide who knows all the best spots.
+- **Affordable Packages:** Outdoorer offers a Ksh 4,000 day trip package, including a ride to/from Mt. Longonot and a guided hike.
+
+**Direction (recorded but not displayed)**
+
+> “Located just 60 km northwest of Nairobi, the park is easily accessible via the Maai Mahiu-Narok road. Plan your trip and enjoy a smooth journey.”
+
+**What is included:** The platform does not state what the entry fee covers. It does not mention guiding, transport, parking, camping or any other inclusion.
+
+**How it is obtained:** Not through Hairyblo. There is no booking control. The **Hacks** text mentions an **Outdoorer** day trip but gives no link, contact detail or purchase route.
+
+**Conditions:** Citizen and non-citizen prices are shown. Adult and child prices are shown. The platform does not define the age of a child, nor does it state what proof of citizenship is required.
+
+#### 5.4.2 Sleeping Warrior
+
+| Item | Detail |
+|---|---|
+| **Place name** | **Sleeping Warrior** |
+| **Category** | **Culture and Heritage** |
+| **Activity** | **Hiking** |
+| **Location label** | **SLEEPING WARRIOR NATIONAL PARK** |
+| **Opening time** | **6:00am** |
+| **Closing time** | **6:00pm** |
+| **Practical detail** | Full record |
+| **Live reachability** | Not reachable |
+
+**Prices**
+
+| Visitor category | Currency | Adult | Child |
+|---|---|---|---|
+| Citizens | KES | 1,200 | 600 |
+
+No non-citizen price is recorded for this place.
+
+**Why visit**
+
+- **Breathtaking Views:** “Marvel at the stunning landscapes of Lake Elementaita and the Great Rift Valley from the top of this unique rock formation. Get those perfect Insta shots!”
+- **Unique Experience:** “Hike up the 'Sleeping Warrior,' a formation that looks like a warrior lying down. It's a one-of-a-kind adventure you won't find anywhere else.”
+- **Wildlife Encounters:** “Spot a variety of wildlife, including zebras, giraffes, and numerous bird species. Perfect for nature enthusiasts and photographers.”
+- **Tranquil Escape:** “Enjoy a peaceful and less crowded hike compared to more popular spots. Ideal for a serene getaway from the city's hustle.”
+- **Memorable Adventure:** “Whether you're hiking with friends or solo, the Sleeping Warrior offers an unforgettable experience and a sense of accomplishment.”
+
+**Tips**
+
+- **Best Time to Visit:** Early morning or late afternoon to avoid the midday heat.
+- **What to Pack:** Water, snacks, sturdy hiking boots, sunscreen, and a camera.
+- **Fitness Level:** Moderate. Be ready for some steep and rocky sections.
+- **Travel Light:** Carry only essentials for a more enjoyable hike.
+- **Stay Hydrated:** Ensure you bring at least 2-3 liters of water per person.
+
+**Hacks**
+
+- **Start Early:** Arrive by 6 AM to catch the sunrise and enjoy cooler temperatures.
+- **Guided Tours:** Enhance your experience with a local guide who can share the area's history and best viewpoints.
+- **Affordable Packages:** Outdoorer offers a Ksh 4,000 day trip package, including transportation and a guided hike.
+
+**Direction (recorded but not displayed)**
+
+> “Located near Lake Elementaita, the Sleeping Warrior is accessible from Nairobi via the Nakuru Highway. Plan your route for a smooth and scenic journey.”
+
+**What is included:** Not stated.
+
+**How it is obtained:** Not through Hairyblo. The **Outdoorer** day trip is mentioned without a link or contact route.
+
+**Conditions:** Citizen prices only. No non-citizen price, no child age definition, no booking conditions.
+
+#### 5.4.3 Mt Kenya
+
+| Item | Detail |
+|---|---|
+| **Place name** | **Mt Kenya** |
+| **Category** | **Culture and Heritage** |
+| **Activity** | **Hiking** |
+| **Location label** | **MOUNT KENYA NATIONAL PARK** |
+| **Opening time** | **6:00am** |
+| **Closing time** | **6:00pm** |
+| **Practical detail** | Full record, including four named packages |
+| **Live reachability** | Not reachable |
+
+**Prices**
+
+| Visitor category | Currency | 3 Day Package | 4 Day Package | 5 Day Package | 6 Day Package |
+|---|---|---|---|---|---|
+| Citizens | KES | 1,290 | 1,720 | 2,150 | 2,580 |
+| Non-citizens | USD | 156 | 208 | 260 | 312 |
+
+These are the only named multi-day packages in the catalogue. The platform does not state what each package includes, what standard of accommodation is used, whether guides or porters are included, or whether park fees are separate.
+
+**Why visit**
+
+- **Stunning Summit:** “Reach the second highest peak in Africa and enjoy breathtaking views of glaciers, valleys, and peaks. Perfect for those epic summit selfies!”
+- **Thrilling Trek:** “Challenge yourself with a multi-day trek through diverse landscapes, from bamboo forests to alpine meadows. An adventure like no other!”
+- **Unique Wildlife:** “Spot unique wildlife, including elephants, buffaloes, and various bird species. Nature lovers will be in heaven!”
+- **Cultural Experience:** “Immerse yourself in local culture with guided tours by experienced local guides. Learn about the traditions and legends of Mt. Kenya.”
+- **Adventure for All:** “Whether you're a seasoned mountaineer or a beginner, Mt. Kenya offers routes and experiences for every level of adventurer.”
+
+**Tips**
+
+- **Best Time to Visit:** January to February and June to September for the best weather conditions.
+- **What to Pack:** Warm clothing, waterproof gear, sturdy hiking boots, trekking poles, and a camera.
+- **Fitness Level:** Moderate to high. Be prepared for altitude and challenging terrain.
+- **Travel Light:** Carry only essential gear to make your trek easier.
+- **Stay Hydrated:** Drink plenty of water and consider carrying a water purification system.
+
+**Hacks**
+
+- **Acclimatize Properly:** Spend a few days at higher altitudes before the trek to reduce the risk of altitude sickness.
+- **Hire Porters and Guides:** Enhance your experience with local guides who know the best routes and porters to help carry your gear.
+- **Affordable Packages:** Outdoorer offers a Ksh 15,000 day trip package, including transportation, a guided hike, and meals.
+
+**Direction (recorded but not displayed)**
+
+> “Located about 175 kilometers northeast of Nairobi, Mt. Kenya is accessible via the Nanyuki-Isiolo road. Plan your trip and enjoy a smooth journey to the base of the mountain.”
+
+**What is included:** Not stated for the 3, 4, 5 or 6 Day Packages. The **Outdoorer** mention says its Ksh 15,000 offer includes transportation, a guided hike and meals, but calls it a “day trip” while the Hairyblo packages run for three to six days.
+
+**How it is obtained:** Not through Hairyblo. No package can be selected or booked.
+
+**Conditions:** Citizen and non-citizen prices. No age, fitness, medical or experience requirements are stated as conditions, although the tips describe the trek as moderate to high fitness.
+
+#### 5.4.4 My Kilimanjaro
+
+| Item | Detail |
+|---|---|
+| **Place name** | **My Kilimanjaro** |
+| **Category** | **Culture and Heritage** |
+| **Activity** | **Hiking** |
+| **Location label** | **MT KILIMANJARO** |
+| **Opening time** | **6:00am** |
+| **Closing time** | **6:00pm** |
+| **Practical detail** | Full record |
+| **Live reachability** | Not reachable |
+
+**Prices**
+
+| Visitor category | Currency | Adult | Child |
+|---|---|---|---|
+| Citizens | KES | 9,065 | 2,590 |
+| Non-citizens | USD | 70 | 20 |
+
+**Why visit**
+
+- **Iconic Summit:** “Reach the highest peak in Africa and enjoy breathtaking 360-degree views from Uhuru Peak. Capture those once-in-a-lifetime summit photos!”
+- **Thrilling Trek:** “Challenge yourself with a multi-day trek through diverse ecosystems, from rainforests to alpine deserts. An adventure of epic proportions!”
+- **Unique Wildlife:** “Encounter a variety of wildlife, including monkeys, antelopes, and exotic birds. A paradise for nature enthusiasts!”
+- **Cultural Experience:** “Immerse yourself in the local culture with knowledgeable guides sharing the history and traditions of Kilimanjaro and the Chagga people..”
+- **Personal Achievements:** “Experience the ultimate sense of accomplishment by conquering one of the world's Seven Summits. Perfect for your bucket list!”
+
+**Tips**
+
+- **Best Time to Visit:** January to March and June to October for the best weather conditions.
+- **What to Pack:** Warm clothing, waterproof gear, sturdy hiking boots, trekking poles, a camera, and a headlamp.
+- **Fitness Level:** Moderate to high. Be prepared for altitude and challenging terrain.
+- **Travel Light:** Carry only essential gear to make your trek easier.
+- **Stay Hydrated:** Drink plenty of water and consider carrying a water purification system.
+
+**Hacks**
+
+- **Acclimatize Properly:** Spend a few days at higher altitudes before the trek to reduce the risk of altitude sickness.
+- **Hire Porters and Guides:** Enhance your experience with local guides who know the best routes and porters to help carry your gear.
+- **Affordable Packages:** Outdoorer offers a Ksh 200,000 package, including transportation, guided trek, meals, and accommodation.
+
+**Direction (recorded but not displayed)**
+
+> “Located in Tanzania, Mt. Kilimanjaro is accessible via Kilimanjaro International Airport (JRO), which is well-connected to major cities. Plan your trip for a smooth journey to the base of the mountain”
+
+**What is included:** Not stated for the entry fee. The **Outdoorer** mention says its Ksh 200,000 package includes transportation, a guided trek, meals and accommodation.
+
+**How it is obtained:** Not through Hairyblo.
+
+**Conditions:** Citizen and non-citizen prices. No age, fitness or medical conditions are stated, although the tips warn about altitude.
+
+**Note:** The place is in Tanzania but sits inside the **Culture and Heritage in Kenya** category. This is a catalogue inconsistency, documented in [Section 18](#18-platform-gaps-and-observations).
+
 <!-- APPEND -->
