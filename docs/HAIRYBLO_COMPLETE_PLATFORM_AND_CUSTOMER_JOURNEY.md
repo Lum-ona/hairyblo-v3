@@ -2420,4 +2420,161 @@ This is consistent with a content showcase, but not with a platform that expects
 
 The social links point to **Wildnow Foundation** profiles. Those profiles may have their own terms and privacy notices, but they are not linked from Hairyblo and were not verified in this investigation. They should not be treated as Hairyblo's policies.
 
+---
+
+## 17. Customer journey flowcharts
+
+The diagrams below show the journeys as the platform actually behaves. Red nodes are dead ends. Green nodes are working pages. Dashed lines show paths that exist in the design but are not currently reachable.
+
+### 17.1 First-time visitor to package acquisition
+
+```mermaid
+flowchart TD
+    A["Visitor discovers Hairyblo"] --> B["Home page"]
+    B --> C{"Choose a route"}
+    C -->|"Category tile"| D["Category page"]
+    C -->|"DESTINATIONS dropdown"| D
+    C -->|"Get In Touch"| E["Contact form"]
+    D --> F["Title and description"]
+    F --> G["Loading..."]
+    G --> H["No activity cards"]
+    H --> I["No package obtained"]
+    E --> J["Submit"]
+    J --> K["Page reloads and message is lost"]
+    K --> I
+    classDef live fill:#e6f4ea,stroke:#137333,color:#0b4f2a
+    classDef dead fill:#ffe0e0,stroke:#c00000,color:#600000
+    class B,D,E live
+    class G,H,I,K dead
+```
+
+**What the diagram shows:** every route from the home page either stops at the contact form or reaches a category page that never loads. There is no successful package-acquisition path.
+
+### 17.2 Returning customer to package acquisition
+
+```mermaid
+flowchart TD
+    A["Returning visitor"] --> B{"Entry point"}
+    B -->|"Home page"| C["Same homepage"]
+    B -->|"Bookmarked category"| D["Category page"]
+    B -->|"Bookmarked activity"| E["Blank page"]
+    B -->|"Bookmarked place"| F["Header and Location:"]
+    C --> G["No recognition or saved state"]
+    G --> H["Same dead end"]
+    D --> I["Loading..."]
+    I --> H
+    E --> H
+    F --> H
+    classDef live fill:#e6f4ea,stroke:#137333,color:#0b4f2a
+    classDef dead fill:#ffe0e0,stroke:#c00000,color:#600000
+    class C,D live
+    class E,F,G,H,I dead
+```
+
+**What the diagram shows:** returning adds no advantage. There is no account, no saved selection and no order history. Bookmarks to inner pages produce empty or loading screens.
+
+### 17.3 Registration and login journey
+
+```mermaid
+flowchart TD
+    A["Customer looks for registration or login"] --> B{"Any account link?"}
+    B -->|"No"| C["No registration page"]
+    C --> D["No login page"]
+    D --> E["No password recovery"]
+    E --> F["No profile or saved details"]
+    F --> G["Browsing remains anonymous"]
+    G --> H["No authentication step in any journey"]
+    B -->|"Guest checkout"| I["No checkout exists"]
+    I --> H
+    classDef dead fill:#ffe0e0,stroke:#c00000,color:#600000
+    class C,D,E,F,G,H,I dead
+```
+
+**What the diagram shows:** there is no registration or login path at all. Authentication never interrupts the journey because it does not exist.
+
+### 17.4 Package selection and checkout journey
+
+```mermaid
+flowchart TD
+    A["Customer wants a package"] --> B{"Can they see activities?"}
+    B -->|"No"| C["Category page stuck on Loading..."]
+    C --> D["No activity cards"]
+    D --> E["No place page"]
+    E --> F["No package selection"]
+    F --> G["No checkout"]
+    G --> H["Journey ends"]
+    B -->|"If catalogue loaded"| I["Activity card"]
+    I --> J["Place page"]
+    J --> K["Entry fee or package tiers"]
+    K --> L{"Booking control?"}
+    L -->|"No"| M["No add to cart or booking form"]
+    M --> H
+    classDef live fill:#e6f4ea,stroke:#137333,color:#0b4f2a
+    classDef dead fill:#ffe0e0,stroke:#c00000,color:#600000
+    classDef intended fill:#fff4cc,stroke:#b58900,color:#5c4600,stroke-dasharray: 5 5
+    class C,D,E,F,G,H,M dead
+    class I,J,K intended
+```
+
+**What the diagram shows:** the actual path stops at **“Loading...”**. Even if the catalogue loaded, the path would stop at the place page because there is no booking control.
+
+### 17.5 Payment success and failure paths
+
+```mermaid
+flowchart TD
+    A["Customer reaches payment"] --> B{"Is there a checkout?"}
+    B -->|"No"| C["No payment page"]
+    C --> D["Success path does not exist"]
+    C --> E["Failure path does not exist"]
+    D --> F["No receipt or confirmation"]
+    E --> F
+    classDef dead fill:#ffe0e0,stroke:#c00000,color:#600000
+    class C,D,E,F dead
+```
+
+**What the diagram shows:** there is no payment step, so neither the success path nor the failure path exists. A customer cannot pay, cannot succeed and cannot fail.
+
+### 17.6 Post-purchase customer journey
+
+```mermaid
+flowchart TD
+    A["Package obtained?"] -->|"No"| B["No order reference"]
+    B --> C["No confirmation email or SMS"]
+    C --> D["No booking status"]
+    D --> E["No tracking, changes, cancellation or support"]
+    E --> F["No after-sales journey"]
+    classDef dead fill:#ffe0e0,stroke:#c00000,color:#600000
+    class B,C,D,E,F dead
+```
+
+**What the diagram shows:** because no package can be obtained, there is no post-purchase journey. There is no confirmation, no booking status and no support.
+
+### 17.7 Intended catalogue journey, not currently reachable
+
+```mermaid
+flowchart TD
+    A["Category page"] -.-> B["Activity cards"]
+    B -.-> C["Activity page"]
+    C -.-> D["See locations"]
+    D -.-> E["Location page"]
+    E -.-> F["Fees, tips, hacks and why visit"]
+    F -.-> G["Customer decides"]
+    G -.-> H["No on-site booking or payment"]
+    H -.-> I["Customer must arrange directly"]
+    classDef intended fill:#fff4cc,stroke:#b58900,color:#5c4600,stroke-dasharray: 5 5
+    class A,B,C,D,E,F,G,H,I intended
+```
+
+**What the diagram shows:** the designed content journey, from category to place detail, exists in the catalogue but is not reachable on the live site. Even if it were, it would end at **“Customer must arrange directly”** because there is no booking or payment.
+
+### 17.8 How to read the flowcharts
+
+- A diamond is a decision point.
+- A rectangle is a page, action or outcome.
+- A solid arrow is an actual path.
+- A dashed arrow is an intended path that is not currently reachable.
+- A red node is a dead end for the customer.
+- A green node is a working page.
+- A yellow node is a designed page that cannot currently be reached.
+
 <!-- APPEND -->
