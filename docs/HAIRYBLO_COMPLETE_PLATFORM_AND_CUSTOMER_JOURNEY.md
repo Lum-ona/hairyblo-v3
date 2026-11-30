@@ -565,4 +565,203 @@ The home page is designed to make a visitor feel the brand and choose a directio
 
 The page succeeds at step 1 and step 2. It fails at step 3, because every category leads to a loading screen. It also fails at step 4, because the contact form does not deliver a message.
 
+### 4.2 Category pages
+
+There are four category pages. They share one layout and differ only in title, description and the activities they would contain.
+
+#### A. Page identity
+
+| Item | Detail |
+|---|---|
+| **Page name** | The category title: **Culture and Heritage in Kenya**, **Nature and Adventure in Kenya**, **Urban Exploration**, or **Relaxation and Wellness** |
+| **Web addresses** | `/activities/culture-and-heritage`, `/activities/nature-and-adventure`, `/activities/urban-exploration`, `/activities/relaxation-and-wellness` |
+| **What the page is about** | A themed collection of activities. |
+| **Purpose** | Help the customer browse activity types inside a theme and open an activity. |
+| **Expected users** | Visitors who have chosen a theme from the homepage or the **DESTINATIONS** menu. |
+| **How a customer reaches it** | By clicking a category tile or a **DESTINATIONS** dropdown item. Direct links also open the page. |
+| **Live status** | **Live but blocked.** The page frame and description appear; the activity cards never load. |
+
+#### B. Page contents
+
+The page contains:
+
+1. **The global header**, identical to the home page.
+2. **The category title**, for example **Culture and Heritage in Kenya**.
+3. **A main description**, written specifically for the category.
+4. **An activity list area**, intended to show activity cards in rows of up to three.
+5. **The word “Loading...”** in place of the activity cards.
+
+There are no filters, no search box, no sort control, no result count, no breadcrumb, no back button, no map and no price summary.
+
+| Category | Exact title | Exact description |
+|---|---|---|
+| Culture and Heritage | **Culture and Heritage in Kenya** | “Kenya is a country rich in culture and heritage, offering numerous destinations that showcase its diverse traditions, history, and cultural landmarks. Here are some top activities in Kenya that highlight culture and heritage” |
+| Nature and Adventure | **Nature and Adventure in Kenya** | “Get ready to explore the great outdoors with our Nature and Adventure category. This section is all about experiencing Kenya's natural beauty through thrilling adrenaline activities and serene nature experiences. Perfect for those who crave excitement and tranquility alike, these adventures promise to leave you with unforgettable memories.” |
+| Urban Exploration | **Urban Exploration** | “Dive into the vibrant urban life of Kenya with our Urban Exploration category. Explore bustling city activities, indulge in the best hotels and restaurants, enjoy various events, and experience the dynamic nightlife. Perfect for Kenyan Gen Z explorers ready to uncover the excitement of city living.” |
+| Relaxation and Wellness | **Relaxation and Wellness** | “Indulge in relaxation and wellness activities to unwind and rejuvenate in Kenya. This category offers a sanctuary for peace-seekers looking to recharge amidst tranquil settings and soothing treatments.” |
+
+The intended activity card shows:
+
+- A background image or animated preview.
+- The activity title.
+- A short description.
+- The words **View More**.
+
+The whole card is clickable and would open the activity page.
+
+#### C. Available interactions
+
+| Element | What the customer sees | What happens when used | Where it leads | Status |
+|---|---|---|---|---|
+| Header **HOME** | Yellow active label | Returns to the home page | Home | Live |
+| Header **DESTINATIONS** | Text label | Opens the category dropdown on hover | Dropdown | Live |
+| Header **ABOUT US** | Text label | Returns home and scrolls to About | About | Live |
+| Header **WHAT WE DO** | Text label | Returns home and scrolls to What We Do | What We Do | Live |
+| Header **STATS** | Text label | Returns home and scrolls to Stats | Stats | Live |
+| Header **GET IN TOUCH** | Text label | Returns home and scrolls to Contact | Contact | Live, not keyboard accessible |
+| Activity card | Would show image, title, description and **View More** | Would open the activity page | Activity page | **Never appears** |
+| **Loading...** | Grey text below the description | Nothing; there is no spinner, retry button or explanation | None | **Permanent** |
+
+The **HOME** item remains highlighted on all four category pages, even though the customer is no longer on the home page. This gives the impression that the category page is part of the home page rather than a separate destination.
+
+#### D. Customer purpose
+
+A customer arrives expecting to see the activities inside the chosen theme — for example, **Hiking**, **Museums and Galleries** and **Cultural Festival** inside **Culture and Heritage**. They expect to compare those activities and open one.
+
+What actually happens is that they see the theme's description and then **“Loading...”**. There is no way to continue, no indication of how long the wait will be, and no alternative route to the activities. The page's purpose is not fulfilled.
+
+---
+
+### 4.3 Activity pages
+
+There are ten activity pages. They share one layout and differ in title, description, background image and the places they would list.
+
+#### A. Page identity
+
+| Item | Detail |
+|---|---|
+| **Page name** | The activity title, for example **Hiking** or **Nightlife** |
+| **Web addresses** | `/activities/{category}/{activity}` — for example `/activities/culture-and-heritage/hiking` |
+| **What the page is about** | A specific type of experience inside a category. |
+| **Purpose** | Explain the activity and present the specific places where it can be done. |
+| **Expected users** | Visitors who have chosen an activity from a category page. |
+| **How a customer reaches it** | By clicking an activity card on a category page. |
+| **Live status** | **Implemented, not reachable.** No activity card ever appears, so no customer can reach this page through the interface. A direct visit produces a blank page. |
+
+#### B. Page contents
+
+The intended layout is a full-screen visual experience:
+
+1. **A background image** — the activity's banner image, or black if no banner exists.
+2. **The activity title**, for example **Hiking**.
+3. **The activity description.**
+4. **A button labelled “See locations”.**
+5. **A horizontal strip of highlight cards**, each showing a place image and place name.
+6. **Left and right arrow icons** and a horizontal line as a scroll indicator.
+7. **A locations panel**, shown after **See locations** is pressed. It contains the heading **LOCATIONS**, a vertically scrolling list of place names, and a button labelled **“Start your adventure”**.
+
+Hovering a highlight card or a location name changes the background image to that place and scrolls the highlight strip. Clicking a highlight card or a location name would open the place's location page.
+
+The arrow icons are decorative. They do not respond to clicks and do not move the strip. The strip moves only when a card is hovered.
+
+**The ten activities and their exact descriptions are:**
+
+| # | Activity | Exact description |
+|---|---|---|
+| 1 | **Hiking** | “Discover hiking like never before! Explore trails rich in culture and heritage, from ancient ruins to historic landmarks. Trek through stunning landscapes while uncovering the stories of the past. Whether you're hiking the lush forests of the Aberdares or the scenic trails of Mount Longonot, every step promises an adventure. Lace up their boots and dive into history. Let's make every hike an epic journey!” |
+| 2 | **Museums and Galleries** | “Immerse yourself in Kenya's rich culture and heritage by exploring its museums and galleries. From ancient artifacts to contemporary art, these cultural hubs offer a deep dive into the country's history and artistic expression. Perfect for  explorers eager to experience culture in a fun and engaging way. Let's make every visit an inspiring adventure!” |
+| 3 | **Cultural Festival** | “Dive into Kenya's vibrant heritage by attending its lively cultural festivals. These events showcase traditional music, dance, food, and art, offering a unique glimpse into the country's rich traditions. Perfect for Kenyan explorers looking to experience culture in a fun and engaging way. Let's make every festival an unforgettable adventure!” |
+| 4 | **Adrenalin Activities** | “Pump up your excitement with high-energy activities. These adventures are designed for thrill-seekers looking to test their limits and feel the rush.” |
+| 5 | **Nature activities** | “Immerse yourself in the tranquility of nature with activities like. These experiences allow you to connect with nature and enjoy the serene beauty of Kenya's landscapes.” |
+| 6 | **Hotels And Restaurants** | “Discover the best places to stay and dine in the city, from luxury hotels to trendy eateries. These spots provide comfort, style, and delicious cuisine for every taste.” |
+| 7 | **Nightlife** | “Experience the dynamic nightlife with activities like clubbing, live music, and rooftop bars. The city's nightlife offers endless fun and excitement after dark.” |
+| 8 | **Health Exercises** | “Boost your well-being with healthy exercises like yoga, pilates, and tai chi. These activities promote flexibility, strength, and mental clarity, helping you maintain a balanced lifestyle.” |
+| 9 | **Nature Walks** | “Immerse yourself in the tranquility of nature with leisurely walks through parks, forests, and nature reserves. These walks help reduce stress and connect you with the natural world.” |
+| 10 | **Relaxation Activities** | “Treat yourself to relaxation activities such as spa visits, boat rides, and aromatherapy. These experiences help reduce stress and promote overall wellness.” |
+
+The places listed inside each activity are documented in full in [Section 5](#5-complete-package-and-service-catalogue).
+
+#### C. Available interactions
+
+| Element | What the customer would see | What happens when used | Where it leads | Status |
+|---|---|---|---|---|
+| **See locations** | Text button in the left panel | Replaces the description with the **LOCATIONS** panel | Locations panel | Implemented, not reachable |
+| **Start your adventure** | Text button under the location list | Returns to the description panel; it does not start a booking, payment or enquiry | Description panel | Implemented, not reachable; the label is misleading |
+| Highlight card | Image and place name | Changes the background image; clicking would open the place page | Location page | Implemented, not reachable |
+| Location name | Text inside **LOCATIONS** | Changes the background image; clicking would open the place page | Location page | Implemented, not reachable |
+| Left arrow | Decorative arrow | Nothing | None | Non-functional |
+| Right arrow | Decorative arrow | Nothing | None | Non-functional |
+| Header items | Same global navigation | Same as on other pages | Home sections or categories | Live |
+
+A direct visit to an activity address produces a **blank page** with no header and no message. A refresh on a page that had been reached through the interface would produce the same result.
+
+#### D. Customer purpose
+
+A customer arrives expecting to understand the activity and see the specific places where it can be done. They expect to choose a place and then see its details or a way to book it.
+
+The page design supports the first half of that purpose: it explains the activity and presents places. It does not support the second half: **“Start your adventure”** does not start anything, and there is no booking or purchase control. Because the page cannot be reached in the live site, none of this is available to a customer.
+
+---
+
+### 4.4 Location pages
+
+There are thirty-three place entries, of which thirty-two are unique. Each has an intended location page.
+
+#### A. Page identity
+
+| Item | Detail |
+|---|---|
+| **Page name** | The place title, for example **Longonot**, **Fort Jesus** or **Karura** |
+| **Web addresses** | `/activities/{category}/{activity}/{location}` — for example `/activities/culture-and-heritage/hiking/longonot` |
+| **What the page is about** | One specific place. |
+| **Purpose** | Give the customer the practical information needed to decide whether to visit. |
+| **Expected users** | Visitors who have chosen a place from an activity page. |
+| **How a customer reaches it** | By clicking a highlight card or a location name on an activity page. |
+| **Live status** | **Implemented, not reachable.** Direct visits show only the header and the word **“Location:”**. |
+
+#### B. Page contents
+
+The intended page is a full-screen background image of the place with a content panel over it. The panel displays, in order:
+
+1. **The place title.**
+2. **“Location:”** followed by the place's location description.
+3. **“Timings:”** with **“Opening:”** and **“Closing:”** times, when timings exist.
+4. **“Pricings”**, when entry fees exist. The fees are grouped by visitor category, and each group lists each ticket type and amount.
+5. **“Hacks”**, when hacks exist, as a bulleted list.
+6. **“Tips”**, when tips exist, as a bulleted list.
+7. **“Why visit”**, when reasons exist, as a bulleted list of a heading and an explanation.
+
+The page does **not** display:
+
+- The activity name or category.
+- A breadcrumb or back link.
+- The **direction** note, even though a direction is recorded for the seven fully detailed places.
+- A photo gallery, map, address pin or contact details.
+- Opening days, holiday closures or seasonal variations.
+- A booking button, price calculator, enquiry form or payment control.
+- Reviews, ratings or user comments.
+- Nearby places or related experiences.
+- A share button or save-to-wishlist control.
+
+A direct visit to a location address shows the header, a black background and the text **“Location:”** with nothing after it. Refreshing a page that had been reached through the interface produces the same empty state.
+
+#### C. Available interactions
+
+| Element | What the customer would see | What happens when used | Status |
+|---|---|---|---|
+| Header items | Global navigation | Same as on other pages | Live |
+| Place content | Read-only text | Nothing | Implemented, not reachable |
+| **Hacks** list | Bulleted advice | Read-only | Implemented, not reachable |
+| **Tips** list | Bulleted advice | Read-only | Implemented, not reachable |
+| **Why visit** list | Headed reasons | Read-only | Implemented, not reachable |
+| **Pricings** | Grouped fees | Read-only | Implemented, not reachable |
+
+There is no interactive element on the location page other than the global header. The page is purely informational.
+
+#### D. Customer purpose
+
+A customer arrives expecting to answer practical questions: Where is it? When is it open? How much does it cost? Why should I go? What should I know? What should I avoid?
+
+The design answers most of those questions for seven places. It does not answer “How do I book or buy this?” because no such step exists. And in the live site, the customer cannot reach the page at all.
+
 <!-- APPEND -->
