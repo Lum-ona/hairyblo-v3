@@ -405,7 +405,7 @@ Before the page appears, a black screen shows a thin vertical yellow line that a
 
 **2. Header and navigation**
 
-The header is fixed to the top of the viewport, black, full width and approximately 8% of the viewport height. It contains no logo and no brand mark. The navigation is uppercase, small and evenly spaced:
+The header is a slim black bar fixed to the top of the page, full width. It contains no logo and no brand mark. The navigation is uppercase, small and evenly spaced:
 
 - **HOME** — shown as the active item with a yellow label and a subtle outline.
 - **DESTINATIONS** — opens a dropdown on hover and scrolls to the destinations section when clicked.
@@ -426,7 +426,7 @@ At the bottom centre of the hero is the tagline:
 
 > **“Travel Smarter, Experience Deeper!”**
 
-Four social icons are intended to sit below the tagline — Facebook, Twitter/X, Instagram and YouTube. They are not visible on the live site. The clickable areas have no visible icon or text and effectively zero size. Their destinations are either blank, a single space, or the home page itself.
+Four social icons are intended to sit below the tagline — Facebook, Twitter/X, Instagram and YouTube. They are not visible on the live site. Nothing is visible or clickable. Their destinations are either blank, a single space, or the home page itself.
 
 There is no call to action in the hero. No button says “Explore packages”, “Book now”, “Find a trip” or “Get started”. The only way forward is to scroll or use the header.
 
@@ -2590,13 +2590,13 @@ These issues were directly observed on the live site or are unambiguously presen
 | A1 | Every category page tested shows **“Loading...”** indefinitely. | Live site; Culture waited 12 seconds; Nature also tested. | The customer cannot reach any activity or place. |
 | A2 | No package can be obtained. | No booking, basket, checkout or payment control anywhere. | The platform cannot fulfil its apparent purpose. |
 | A3 | Direct category links also show **“Loading...”**. | Live site. | Shared or bookmarked category links fail. |
-| A4 | Direct activity links produce a blank page. | Live site; background error. | Shared activity links are unusable. |
+| A4 | Direct activity links produce a blank page. | Live site; no content or message. | Shared activity links are unusable. |
 | A5 | Direct place links show only **“Location:”**. | Live site. | Shared place links lose all content. |
 | A6 | Unknown addresses show only the header. | Live site. | A mistyped link gives no explanation or recovery. |
 | A7 | The contact form discards the message and reloads the page. | Live site; page reloads with `?`; fields clear. | Customers believe they have made contact when they have not. |
 | A8 | No contact email, phone number, address or hours. | Live site. | Customers have no reliable contact channel. |
 | A9 | The logo in the contact panel is broken. | Live site; image area empty. | The brand panel looks unfinished. |
-| A10 | Social icons are invisible in the hero and contact panel. | Live site; clickable areas have no size. | Social proof and contact routes are hidden. |
+| A10 | Social icons are invisible in the hero and contact panel. | Live site; nothing visible or clickable. | Social proof and contact routes are hidden. |
 | A11 | Hero social links go to a space, a blank value or the home page. | Live site. | The icons would not work even if visible. |
 | A12 | No footer is displayed on any page. | Live site. | No copyright, policy links, contact details or social links at the bottom. |
 | A13 | On mobile, the **Culture and Heritage** tile is covered by the **Nature and Adventure** tile. | Live site at 390 × 844; both tiles occupy the same position. | A whole category is invisible and unclickable. |
@@ -2624,7 +2624,7 @@ These require further verification or depend on conditions that could not be tes
 
 | # | Observation | Why it is uncertain |
 |---|---|---|
-| B1 | Restoring the catalogue service may not be enough to make activity cards appear. | The page has never displayed them in the inspected build, so the full path cannot be confirmed. |
+| B1 | Restoring the catalogue service may not be enough to make activity cards appear. | The page has never displayed them on the inspected site, so the full path cannot be confirmed. |
 | B2 | Prices may be out of date. | No date or validity period is shown. |
 | B3 | **Fort Jesus** non-citizen prices are in **KES**, while other parks use **USD**. | It may be intentional, but it is inconsistent and unexplained. |
 | B4 | **My Kilimanjaro** is in Tanzania but appears under **Culture and Heritage in Kenya**. | It may be a regional East Africa choice, but it is not explained. |
@@ -2861,12 +2861,12 @@ The live site was inspected on 30 November 2026 at <https://hairyblo-v3.vercel.a
 | 5 | Category page content | Wait 12 seconds | Title and description appear, then **“Loading...”** remains |
 | 6 | Category pages | Test Culture and Heritage and Nature and Adventure | Both show **“Loading...”**; the same page design serves all four |
 | 7 | Direct category link | Open `/activities/culture-and-heritage` | **“Loading...”** |
-| 8 | Direct activity link | Open `/activities/culture-and-heritage/hiking` | Blank page; background error |
+| 8 | Direct activity link | Open `/activities/culture-and-heritage/hiking` | Blank page; no content or message |
 | 9 | Direct place link | Open `/activities/culture-and-heritage/hiking/longonot` | Header and **“Location:”** only |
 | 10 | Unknown address | Open `/does-not-exist` | Header only; no 404 message |
 | 11 | Contact form submit | Fill all fields and press **Submit** | Page reloads to `/` with `?`; fields clear; no message |
 | 12 | Contact logo | Inspect the image | Image does not display |
-| 13 | Social icons | Inspect hero and contact links | No visible icon; clickable areas have no size |
+| 13 | Social icons | Inspect hero and contact links | No visible icon; nothing clickable |
 | 14 | Footer | Search every page | No footer displayed |
 | 15 | Desktop category headings | Measure at 1440 × 900 | **Culture and Heritage** off-screen left; **Urban Exploration** above its tile |
 | 16 | Desktop **What We Do** text | Measure at 1440 × 900 | Text clipped at the right edge |
