@@ -881,4 +881,62 @@ For completeness, the following customer-facing pages do not exist anywhere in t
 - **Delivery and fulfilment information** — none exists.
 - **404 page** — none exists.
 
+---
+
+## 5. Complete package and service catalogue
+
+### 5.1 What “package” means in Hairyblo
+
+The word **package** is used in three different ways in the platform's content, and none of them describes a product that a customer can buy from Hairyblo:
+
+1. **A content bundle** — a category, an activity, or a place entry. For example, **Hiking** is an activity “package” containing four places.
+2. **An entry fee** — the price a visitor pays at an attraction. For example, **Longonot** charges citizens KES 300 for an adult.
+3. **A named multi-day or third-party offer** — for example, the **3 Day Package**, **4 Day Package**, **5 Day Package** and **6 Day Package** for **Mt Kenya**, or the **Outdoorer** offers mentioned inside the **Hacks** advice.
+
+There is no Hairyblo package product, no package page, no package price for Hairyblo's own service, no basket, no booking and no payment. A customer cannot obtain any of the offerings through the platform.
+
+This section documents every offering that exists in the catalogue, whether or not it is currently reachable.
+
+### 5.2 Category catalogue
+
+| # | Category | Exact title | Exact description | Activities | Place entries | Entries with practical detail |
+|---|---|---|---|---|---|---|
+| 1 | Culture and Heritage | **Culture and Heritage in Kenya** | “Kenya is a country rich in culture and heritage, offering numerous destinations that showcase its diverse traditions, history, and cultural landmarks. Here are some top activities in Kenya that highlight culture and heritage” | 3 | 11 | 7 entries, 6 unique |
+| 2 | Nature and Adventure | **Nature and Adventure in Kenya** | “Get ready to explore the great outdoors with our Nature and Adventure category. This section is all about experiencing Kenya's natural beauty through thrilling adrenaline activities and serene nature experiences. Perfect for those who crave excitement and tranquility alike, these adventures promise to leave you with unforgettable memories.” | 2 | 6 | 0 |
+| 3 | Urban Exploration | **Urban Exploration** | “Dive into the vibrant urban life of Kenya with our Urban Exploration category. Explore bustling city activities, indulge in the best hotels and restaurants, enjoy various events, and experience the dynamic nightlife. Perfect for Kenyan Gen Z explorers ready to uncover the excitement of city living.” | 2 | 6 | 0 |
+| 4 | Relaxation and Wellness | **Relaxation and Wellness** | “Indulge in relaxation and wellness activities to unwind and rejuvenate in Kenya. This category offers a sanctuary for peace-seekers looking to recharge amidst tranquil settings and soothing treatments.” | 3 | 10 | 0 |
+
+**Category totals:** 4 categories, 10 activities, 33 place entries, 8 detailed entries (7 unique).
+
+### 5.3 Activity catalogue
+
+| # | Activity | Parent category | Exact description | Place entries | Detail records |
+|---|---|---|---|---|---|
+| 1 | **Hiking** | Culture and Heritage | “Discover hiking like never before! Explore trails rich in culture and heritage, from ancient ruins to historic landmarks. Trek through stunning landscapes while uncovering the stories of the past. Whether you're hiking the lush forests of the Aberdares or the scenic trails of Mount Longonot, every step promises an adventure. Lace up their boots and dive into history. Let's make every hike an epic journey!” | 4 | 4 |
+| 2 | **Museums and Galleries** | Culture and Heritage | “Immerse yourself in Kenya's rich culture and heritage by exploring its museums and galleries. From ancient artifacts to contemporary art, these cultural hubs offer a deep dive into the country's history and artistic expression. Perfect for  explorers eager to experience culture in a fun and engaging way. Let's make every visit an inspiring adventure!” | 4 | 4 |
+| 3 | **Cultural Festival** | Culture and Heritage | “Dive into Kenya's vibrant heritage by attending its lively cultural festivals. These events showcase traditional music, dance, food, and art, offering a unique glimpse into the country's rich traditions. Perfect for Kenyan explorers looking to experience culture in a fun and engaging way. Let's make every festival an unforgettable adventure!” | 3 | 0 |
+| 4 | **Adrenalin Activities** | Nature and Adventure | “Pump up your excitement with high-energy activities. These adventures are designed for thrill-seekers looking to test their limits and feel the rush.” | 3 | 0 |
+| 5 | **Nature activities** | Nature and Adventure | “Immerse yourself in the tranquility of nature with activities like. These experiences allow you to connect with nature and enjoy the serene beauty of Kenya's landscapes.” | 3 | 0 |
+| 6 | **Hotels And Restaurants** | Urban Exploration | “Discover the best places to stay and dine in the city, from luxury hotels to trendy eateries. These spots provide comfort, style, and delicious cuisine for every taste.” | 3 | 0 |
+| 7 | **Nightlife** | Urban Exploration | “Experience the dynamic nightlife with activities like clubbing, live music, and rooftop bars. The city's nightlife offers endless fun and excitement after dark.” | 3 | 0 |
+| 8 | **Health Exercises** | Relaxation and Wellness | “Boost your well-being with healthy exercises like yoga, pilates, and tai chi. These activities promote flexibility, strength, and mental clarity, helping you maintain a balanced lifestyle.” | 3 | 0 |
+| 9 | **Nature Walks** | Relaxation and Wellness | “Immerse yourself in the tranquility of nature with leisurely walks through parks, forests, and nature reserves. These walks help reduce stress and connect you with the natural world.” | 3 | 0 |
+| 10 | **Relaxation Activities** | Relaxation and Wellness | “Treat yourself to relaxation activities such as spa visits, boat rides, and aromatherapy. These experiences help reduce stress and promote overall wellness.” | 4 | 0 |
+
+### 5.4 Place catalogue with full practical records
+
+Seven unique places have full records. One of them, **Ardhi gallery**, appears twice in the catalogue, so there are eight full records in total. The eight records are documented below in catalogue order.
+
+Each record includes:
+
+- **Identity** — category, activity, location and timings.
+- **Prices** — as recorded, grouped by visitor category.
+- **Why visit** — the platform's reasons.
+- **Tips** — the platform's practical advice.
+- **Hacks** — the platform's informal shortcuts.
+- **Direction** — the recorded route note. This is **not displayed** on the location page.
+- **What is included** — only what the platform states.
+- **How it is obtained** — whether Hairyblo sells or books it.
+- **Conditions** — eligibility or requirements stated by the platform.
+
 <!-- APPEND -->
