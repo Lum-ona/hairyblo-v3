@@ -2330,4 +2330,94 @@ No user type can:
 - Contact Hairyblo successfully.
 - Read terms, privacy or refund policies.
 
+---
+
+## 16. Customer-facing policies and information
+
+### 16.1 Summary
+
+Hairyblo publishes no customer-facing policies. There are no terms and conditions, no privacy policy, no refund policy, no cancellation policy, no delivery or fulfilment policy, and no payment terms. There is also no FAQ and no contact email or phone number.
+
+The only customer information is the marketing copy on the homepage and the catalogue content for seven places.
+
+### 16.2 What information exists
+
+| Topic | Available? | Where | What it says |
+|---|---|---|---|
+| **About information** | Yes | Home page, **About** | A short brand statement about discovering hidden gems, guides, videos, reviews and links |
+| **Service descriptions** | Partial | Home page, **What We Do**; category and activity records | Curated lists, guides, videos and advice; no description of a purchasable service |
+| **Package descriptions** | Partial | Seven place records | Entry fees, timings, reasons, tips and hacks; no inclusions or booking terms |
+| **Pricing disclosures** | Partial | Seven place records | Some entry fees and **Mt Kenya** tiers; no taxes, date, currency policy or inclusions |
+| **Frequently asked questions** | **No** | None | None |
+| **Contact information** | **No** | None | No email, phone, address or hours |
+| **Delivery and fulfilment information** | **No** | None | None |
+| **Payment policies** | **No** | None | None |
+| **Cancellation policy** | **No** | None | None |
+| **Refund policy** | **No** | None | None |
+| **Privacy policy** | **No** | None | None |
+| **Terms and conditions** | **No** | None | None |
+| **Cookie notice** | **No** | None | None |
+| **Accessibility statement** | **No** | None | None |
+| **Complaints procedure** | **No** | None | None |
+| **Safety information** | Partial | Tips in some place records | Hydration, altitude, fitness and packing advice |
+| **Age policy** | Partial | Adult and child prices | No age ranges |
+| **Residency policy** | Partial | Citizen, East African and non-citizen prices | No proof requirements |
+
+### 16.3 What each topic means for the customer
+
+**About information.** The customer learns the brand's ambition but not what Hairyblo will actually do for them. The copy promises reviews and links that do not exist as features.
+
+**Service descriptions.** The customer learns that Hairyblo curates places and provides guides, videos and advice. They do not learn whether Hairyblo sells trips, acts as an agent, earns a commission or only publishes content.
+
+**Package descriptions.** The customer can read prices and advice for seven places, but cannot tell what a price includes, whether it is current, whether it is per person, whether taxes apply or whether a place is available.
+
+**Pricing disclosures.** The customer sees **KES**, **USD** and **Ksh** without an exchange rate or date. Two places show **0** instead of **Free**. One place uses **KES** for non-citizens while others use **USD**. The customer cannot compare prices reliably.
+
+**Frequently asked questions.** There are none. A customer with a question about booking, payment, children, cancellations or access has nowhere to look.
+
+**Contact information.** There is none. The only contact route is a form that does not send. The social links point to Wildnow Foundation and are invisible.
+
+**Delivery and fulfilment.** There is no information because there is no delivery or fulfilment. A customer cannot learn where to meet, when to arrive, what to bring or how to collect a ticket.
+
+**Payment policies.** There are none because there is no payment. A customer cannot learn which methods are accepted, when they are charged or how a refund would be handled.
+
+**Cancellation policy.** There is none. A customer cannot cancel or know what happens if they do.
+
+**Refund policy.** There is none. A customer cannot request a refund or know their rights.
+
+**Privacy policy.** There is none. The contact form collects **Name**, **Subject** and **Message** without a notice explaining what happens to that data.
+
+**Terms and conditions.** There are none. There is no contract, no liability position and no governing law.
+
+**Cookie notice.** There is none. A customer is not told what is stored in their browser.
+
+**Accessibility statement.** There is none. The site has known keyboard and visual issues, including an inaccessible **GET IN TOUCH** item and invisible social icons.
+
+**Complaints procedure.** There is none. A customer has no escalation route.
+
+**Safety information.** The place tips include hydration, altitude, fitness and packing advice. There is no emergency contact, evacuation procedure, insurance requirement or liability statement.
+
+**Age policy.** Adult and child prices exist, but no age range is defined.
+
+**Residency policy.** Citizen, East African and non-citizen prices exist, but no proof or eligibility rules are defined.
+
+### 16.4 Practical effect of the missing policies
+
+A customer cannot:
+
+- Know the terms on which a package would be sold.
+- Know whether a price is final.
+- Know how to cancel or change a booking.
+- Know how to get a refund.
+- Know how their data is used.
+- Know who is responsible if something goes wrong.
+- Know how to complain.
+- Know whether the site is accessible to them.
+
+This is consistent with a content showcase, but not with a platform that expects customers to obtain packages.
+
+### 16.5 External policies
+
+The social links point to **Wildnow Foundation** profiles. Those profiles may have their own terms and privacy notices, but they are not linked from Hairyblo and were not verified in this investigation. They should not be treated as Hairyblo's policies.
+
 <!-- APPEND -->
