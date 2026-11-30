@@ -764,4 +764,121 @@ A customer arrives expecting to answer practical questions: Where is it? When is
 
 The design answers most of those questions for seven places. It does not answer “How do I book or buy this?” because no such step exists. And in the live site, the customer cannot reach the page at all.
 
+---
+
+### 4.5 Unknown addresses
+
+| Item | Detail |
+|---|---|
+| **Page name** | None |
+| **Web address** | Any address that does not match a known page |
+| **What the customer sees** | The black header with its six navigation items, and nothing below it. |
+| **Message** | None. There is no “page not found” message, no explanation, no search box and no link back to the homepage. |
+| **Status** | **No 404 experience** |
+
+A customer who follows a broken or outdated link is left on an empty black page with only the header. The only recovery is to press **HOME** or use the browser's back button.
+
+---
+
+### 4.6 The contact section in detail
+
+The contact section is part of the home page, not a separate page. It is reached by **GET IN TOUCH** or by scrolling to the bottom of the home page.
+
+| Item | Detail |
+|---|---|
+| **Heading** | **Hairyblo** |
+| **Logo** | A logo image is requested but does not display; the image area is empty. |
+| **Tagline** | **“Travel Smarter, Experience Deeper!”** |
+| **Social links** | Facebook, Twitter/X, Instagram and YouTube links exist, but the icons are invisible. |
+| **Form fields** | **Name**, **Subject**, **Message** |
+| **Submit control** | Yellow **Submit** button |
+| **Validation** | None |
+| **Required fields** | None marked |
+| **Email address field** | None |
+| **Phone number field** | None |
+| **Privacy notice** | None |
+| **Consent checkbox** | None |
+| **Success message** | None |
+| **Error message** | None |
+| **What happens on submit** | The page reloads to the same address with `?`, the fields are cleared, and no message is shown. |
+| **Contact email** | Not displayed |
+| **Contact phone** | Not displayed |
+| **Postal address** | Not displayed |
+| **Opening hours** | Not displayed |
+
+The social links point to:
+
+- `https://www.facebook.com/wildnowfoundation`
+- `https://twitter.com/WildnowF`
+- `https://www.instagram.com/wildnowfoundation/`
+- `https://www.youtube.com/channel/UCOwyOyK5LqLbR9byJWxzT1w`
+
+These are **Wildnow Foundation** accounts, not accounts named Hairyblo. The relationship between the two names is not explained anywhere on the site.
+
+Because the icons are invisible and the link areas have no size, a customer cannot see or click them in the normal interface. Even if they could, the destination is a different organisation's social profile.
+
+---
+
+### 4.7 Desktop and mobile experiences
+
+The site is responsive in layout but not consistently usable at either size tested.
+
+#### Desktop at 1440 × 900
+
+| Area | What happens |
+|---|---|
+| Header | Full navigation is visible; no logo; **HOME** is highlighted. |
+| Hero | Full-screen video fills the viewport; tagline at the bottom. |
+| About | Text on the left, collage on the right; readable. |
+| What We Do | Video on the left, text on the right; the text is clipped at the right edge. |
+| Destinations | Four tiles visible; **Culture and Heritage** heading is pushed off the left edge; **Urban Exploration** heading sits above its tile. |
+| Stats | Four counters in a row. |
+| Contact | Two panels side by side; broken logo; invisible social icons; form visible. |
+| Footer | Absent. |
+
+#### Mobile at 390 × 844
+
+| Area | What happens |
+|---|---|
+| Header | Only a yellow hamburger icon is visible; the menu opens as a white panel with the five navigation items. |
+| Hero | Video is letterboxed; tagline at the bottom. |
+| About | Text stacks; collage remains behind. |
+| What We Do | Video and text stack; text remains clipped in places. |
+| Destinations | **Culture and Heritage** and **Nature and Adventure** occupy the same position; the Nature tile covers the Culture tile. **Urban Exploration** and **Relaxation and Wellness** stack below. |
+| Stats | Counters stack vertically. |
+| Contact | Form stacks below the brand panel; broken logo and invisible social icons remain. |
+| Footer | Absent. |
+| Mobile menu | Remains open after a navigation item is chosen, covering the section the customer selected. |
+
+#### Tablet and other widths
+
+No tablet-specific verification was performed. The observations above apply to the two tested widths. Other widths may show different clipping or overlap.
+
+---
+
+### 4.8 Pages and experiences that do not exist
+
+For completeness, the following customer-facing pages do not exist anywhere in the platform:
+
+- **About us** as a page — the About content is only a section on the home page.
+- **Contact us** as a page — the contact content is only a section on the home page.
+- **Destinations** as a directory — there is no list of all places, only four category tiles.
+- **Search results** — no search exists.
+- **Filtered results** — no filters exist.
+- **Package detail** — no package product page exists.
+- **Booking form** — no booking form exists.
+- **Basket or cart** — no basket exists.
+- **Checkout** — no checkout exists.
+- **Payment** — no payment page exists.
+- **Order confirmation** — no confirmation page exists.
+- **Customer account** — no account area exists.
+- **Order history** — no order history exists.
+- **Support** — no support page, chat or ticket form exists.
+- **FAQ** — no FAQ exists.
+- **Terms and conditions** — none exists.
+- **Privacy policy** — none exists.
+- **Refund and cancellation policy** — none exists.
+- **Delivery and fulfilment information** — none exists.
+- **404 page** — none exists.
+
 <!-- APPEND -->
