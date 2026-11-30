@@ -377,4 +377,192 @@ The only other live paths from the home page are:
 
 There is no breadcrumb, no back button and no “return to results” control on any inner page. A customer who reaches an inner page must use the header or the browser back button.
 
+---
+
+## 4. Detailed page-by-page documentation
+
+### 4.1 Home page
+
+#### A. Page identity
+
+| Item | Detail |
+|---|---|
+| **Page name** | Home |
+| **Web address** | `/` |
+| **What the page is about** | The Hairyblo brand, its travel philosophy and its four experience categories. |
+| **Purpose** | Introduce Hairyblo, establish its point of view, and route visitors into a category or the contact form. |
+| **Expected users** | First-time visitors, returning visitors, social-media followers and anyone evaluating whether Hairyblo is relevant to their trip. |
+| **How a customer reaches it** | Direct visit, search result, shared link, social-media link, or the **HOME** item in the header. |
+| **Live status** | **Live and working**, with several visual and functional defects. |
+
+#### B. Page contents
+
+The home page is a single vertical scroll with seven visible areas. A footer is not displayed.
+
+**1. Preloader**
+
+Before the page appears, a black screen shows a thin vertical yellow line that animates for roughly two seconds. The line grows and a grey line moves down. The screen then disappears. The effect is purely atmospheric; it does not report progress or loading status.
+
+**2. Header and navigation**
+
+The header is fixed to the top of the viewport, black, full width and approximately 8% of the viewport height. It contains no logo and no brand mark. The navigation is uppercase, small and evenly spaced:
+
+- **HOME** — shown as the active item with a yellow label and a subtle outline.
+- **DESTINATIONS** — opens a dropdown on hover and scrolls to the destinations section when clicked.
+- **ABOUT US** — scrolls to the About section.
+- **WHAT WE DO** — scrolls to the What We Do section.
+- **STATS** — scrolls to the statistics section.
+- **GET IN TOUCH** — scrolls to the contact section.
+
+The **DESTINATIONS** dropdown contains four items: **Culture and Heritage**, **Nature and Adventure**, **Urban Exploration** and **Relaxation and Wellness**.
+
+The header has no search, no account link, no basket, no language selector and no currency selector. On mobile, the navigation collapses behind a hamburger icon made of three yellow lines.
+
+**3. Hero**
+
+The hero is a full-screen background video. The video shows the word **HAIRYBLO** carved in large weathered stone letters, with grass growing from the letters and rain or particles falling. The video is approximately thirty seconds long, plays automatically, is muted and loops.
+
+At the bottom centre of the hero is the tagline:
+
+> **“Travel Smarter, Experience Deeper!”**
+
+Four social icons are intended to sit below the tagline — Facebook, Twitter/X, Instagram and YouTube. They are not visible on the live site. The clickable areas have no visible icon or text and effectively zero size. Their destinations are either blank, a single space, or the home page itself.
+
+There is no call to action in the hero. No button says “Explore packages”, “Book now”, “Find a trip” or “Get started”. The only way forward is to scroll or use the header.
+
+**4. About**
+
+The About section has a yellow label **About** and a large serif heading:
+
+> **“Explore the world like never before, discovering hidden gems and iconic landmarks with unparalleled insights.”**
+
+Below the heading are two paragraphs:
+
+> “Dive into a treasure trove of relevant information about each destination, complete with engaging videos and honest reviews to give you a deep, authentic understanding. Our comprehensive guides include links to relevant websites, ensuring you have everything you need at your fingertips.”
+
+> “Start your journey today and see where Hairyblo takes you!”
+
+The section sits over a background collage of travel photographs — maps, city scenes, landscapes, stamps and postcards — darkened so that the text remains readable. The text occupies the left side; the collage is more visible on the right.
+
+The paragraph promises three things that are not present elsewhere on the platform: **honest reviews**, **links to relevant websites**, and **comprehensive guides**. The guides exist in partial form for seven places. Reviews and external links do not exist as customer-facing features.
+
+**5. What We Do**
+
+The section heading is a yellow line:
+
+> **“Unveiling Travel Secrets”**
+
+Below it are two paragraphs:
+
+> “At Hairyblo, we transform the way you experience travel by providing expertly curated lists of the coolest spots around the globe, in-depth destination guides, and engaging videos.”
+
+> “Make informed decisions with our honest traveler reviews and easily access essential resources through our convenient links to relevant websites.”
+
+A video sits on the left. It is approximately twenty-four seconds long, plays automatically, is muted and loops. The video shows postcard-style travel imagery, including landscapes and city scenes, arranged like a scrapbook.
+
+At a desktop width of 1440 pixels, the text on the right is clipped at the right edge of the viewport. Words at the end of lines are cut off. The section therefore does not present its full message on a common laptop screen.
+
+**6. Destinations**
+
+This is the main browsing area. It is a collage of four large image tiles, each representing a category:
+
+| Tile | Visible heading | Image content | Position |
+|---|---|---|---|
+| 1 | **Culture and Heritage** | A woman in traditional dress standing in grassland | Tall tile on the left |
+| 2 | **Nature and Adventure** | A motocross rider on a dirt track | Narrow tile in the centre |
+| 3 | **Urban Exploration** | A city skyline at dusk | Wide tile at the top right |
+| 4 | **Relaxation and Wellness** | Two people painting outdoors | Wide tile at the bottom right |
+
+Each tile is a link covering the whole image. The heading is displayed as separate text over the image, not inside the link. There is no description, no price, no location count and no “View” button on the tile.
+
+At 1440 pixels wide, the **Culture and Heritage** heading is pushed off the left edge of the screen, and the **Urban Exploration** heading sits above the visible area of its tile. The images remain visible, but the labels are partly or wholly missing.
+
+At a mobile width of 390 pixels, the **Culture and Heritage** and **Nature and Adventure** tiles occupy exactly the same position. The Nature tile covers the Culture tile. The **Urban Exploration** and **Relaxation and Wellness** tiles stack below. As a result, the **Culture and Heritage** tile cannot be seen or clicked on mobile.
+
+**7. Stats**
+
+The section heading is:
+
+> **“We are blowing up the medias”**
+
+Four animated counters sit in outlined boxes:
+
+| Counter | Label |
+|---|---|
+| 33000 | **Followers** |
+| 100 | **Product Design** |
+| 50 | **Job Event** |
+| 10 | **Brand Deals** |
+
+The numbers count up from zero when the section is reached. The labels are not explained. Three of the four — **Product Design**, **Job Event** and **Brand Deals** — do not describe travel content or customer value. The phrase **“medias”** is not standard English.
+
+**8. Contact**
+
+The contact section sits over a dark, repeating image of a city skyline at sunset. It has two panels.
+
+The left panel contains:
+
+- The heading **Hairyblo**
+- A logo image that does not display (the image is broken)
+- The tagline **“Travel Smarter, Experience Deeper!”**
+- Four social icons that are not visible
+
+The right panel contains a form:
+
+| Field | Type | Visible label | Placeholder |
+|---|---|---|---|
+| 1 | Text input | **Name** | **Name** |
+| 2 | Text input | **Subject** | **Subject** |
+| 3 | Text area | **Message** | None |
+| 4 | Submit button | None | **Submit** |
+
+The **Submit** button is bright yellow and spans the form width.
+
+The form asks for no email address and no phone number. It has no required-field markers, no validation messages, no privacy notice and no consent checkbox. It does not display a success message or an error message. When **Submit** is pressed, the page reloads to the same address with a question mark appended, the fields are cleared, and the message is not delivered anywhere the customer can see.
+
+**9. Footer**
+
+No footer is displayed on the home page or on any inner page. There is no copyright line, no social links, no policy links, no contact details and no site map at the bottom of the page.
+
+#### C. Available interactions
+
+| Element | Location | What the customer sees | What happens when used | Where it leads | Status |
+|---|---|---|---|---|---|
+| **HOME** | Header | Yellow active label | Returns to `/` and the top of the page | Home | Live and working |
+| **DESTINATIONS** | Header | Text label | On hover, opens the four-category dropdown; on click, returns to home and scrolls to the destinations tiles | Destinations section | Live and working |
+| **Culture and Heritage** | Dropdown | Text item | Opens the Culture and Heritage category page | `/activities/culture-and-heritage` | Opens, then **“Loading...”** |
+| **Nature and Adventure** | Dropdown | Text item | Opens the Nature and Adventure category page | `/activities/nature-and-adventure` | Opens, then **“Loading...”** |
+| **Urban Exploration** | Dropdown | Text item | Opens the Urban Exploration category page | `/activities/urban-exploration` | Opens, then **“Loading...”** |
+| **Relaxation and Wellness** | Dropdown | Text item | Opens the Relaxation and Wellness category page | `/activities/relaxation-and-wellness` | Opens, then **“Loading...”** |
+| **ABOUT US** | Header | Text label | Scrolls to the About section; from an inner page, returns home first and then scrolls | About section | Live and working |
+| **WHAT WE DO** | Header | Text label | Scrolls to the What We Do section | What We Do section | Live and working |
+| **STATS** | Header | Text label | Scrolls to the Stats section | Stats section | Live and working |
+| **GET IN TOUCH** | Header | Text label | Scrolls to the contact section; this item is a plain text block, not a link, and cannot be reached with the keyboard | Contact section | Live, but not keyboard accessible |
+| **Culture and Heritage** tile | Destinations | Full-bleed image with heading | Opens the Culture and Heritage category page | Category page | Opens, then **“Loading...”**; heading clipped on desktop and tile hidden on mobile |
+| **Nature and Adventure** tile | Destinations | Full-bleed image with heading | Opens the Nature and Adventure category page | Category page | Opens, then **“Loading...”** |
+| **Urban Exploration** tile | Destinations | Full-bleed image with heading | Opens the Urban Exploration category page | Category page | Opens, then **“Loading...”**; heading clipped on desktop |
+| **Relaxation and Wellness** tile | Destinations | Full-bleed image with heading | Opens the Relaxation and Wellness category page | Category page | Opens, then **“Loading...”** |
+| Hero social icons | Hero | Nothing visible | Clickable areas are empty; destinations are a space, blank, the home page, or blank | Effectively nowhere | Not visible, not functional |
+| Contact social icons | Contact | Nothing visible | Would open Wildnow Foundation profiles on Facebook, Twitter/X, Instagram and YouTube | External | Links exist, icons invisible |
+| **Name** | Contact form | White text field labelled **Name** | Accepts text; no validation | Stays on the page | Live but not submitted |
+| **Subject** | Contact form | White text field labelled **Subject** | Accepts text; no validation | Stays on the page | Live but not submitted |
+| **Message** | Contact form | White text area labelled **Message** | Accepts multi-line text; no validation | Stays on the page | Live but not submitted |
+| **Submit** | Contact form | Yellow button | Reloads the page, clears the fields and discards the message | Same page with `?` | **Non-functional** |
+| Hamburger icon | Mobile header | Three yellow lines | Opens or closes the white navigation panel | Navigation panel | Live; remains open after a section is chosen |
+| Hero video | Hero | Stone **HAIRYBLO** letters, rain and grass | Plays automatically, muted, on a loop | None | Live; no visible controls |
+| What We Do video | What We Do | Postcard-style travel imagery | Plays automatically, muted, on a loop | None | Live; no visible controls |
+| Statistic counters | Stats | Yellow numbers counting up | Animate when the section is reached | None | Live |
+| Section reveal effects | Whole page | Sections fade and slide into view | Triggered on scroll | None | Live |
+
+#### D. Customer purpose
+
+The home page is designed to make a visitor feel the brand and choose a direction. A customer is expected to:
+
+1. Understand that Hairyblo is about deeper travel experiences in Kenya.
+2. Recognise the four categories as the main way to explore.
+3. Pick the category that matches their mood or interest.
+4. Optionally read the brand story or send a message.
+
+The page succeeds at step 1 and step 2. It fails at step 3, because every category leads to a loading screen. It also fails at step 4, because the contact form does not deliver a message.
+
 <!-- APPEND -->
