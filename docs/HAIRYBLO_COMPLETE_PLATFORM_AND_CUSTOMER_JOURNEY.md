@@ -2145,4 +2145,189 @@ The absence of a dashboard means the platform cannot support any of the normal e
 
 Because there is also no purchase, the dashboard's absence is consistent with the platform's current state: it is a content showcase, not a transaction service.
 
+---
+
+## 14. Other platform features
+
+### 14.1 Feature matrix
+
+| Feature | Present? | Where | What it does | Customer value |
+|---|---|---|---|---|
+| Fixed header navigation | Yes | Every page | Jumps to home-page sections | Works |
+| **DESTINATIONS** hover dropdown | Yes | Header | Lists the four categories | Works |
+| Smooth scroll to sections | Yes | Header | Scrolls with an offset | Works |
+| Hero background video | Yes | Home | 30-second looping brand video | Atmospheric |
+| **What We Do** video | Yes | Home | 24-second looping travel montage | Atmospheric |
+| Preloader | Yes | First load | 2-second yellow-line animation | Delays content |
+| Animated statistic counters | Yes | Home | Counts up to four figures | Decorative |
+| Scroll reveal animations | Yes | Home | Fades and slides sections in | Decorative |
+| Category tiles | Yes | Home | Open category pages | Works, then blocks |
+| Activity cards | Designed | Category pages | Would open activity pages | Never appears |
+| Activity page | Designed | Inner page | Explains an activity and lists places | Not reachable |
+| Location page | Designed | Inner page | Shows fees, timings, tips, hacks | Not reachable |
+| **See locations** toggle | Designed | Activity page | Switches to the location list | Not reachable |
+| **Start your adventure** | Designed | Activity page | Returns to the description | Misleading; no action |
+| Contact form | Yes | Home | Collects **Name**, **Subject**, **Message** | Does not send |
+| Social links | Links exist | Hero and contact | Would open social profiles | Icons invisible |
+| Mobile hamburger menu | Yes | Mobile | Opens the navigation panel | Opens; stays open |
+| Statistics section | Yes | Home | Four social-proof figures | Unclear meaning |
+| External operator mentions | Text only | Hacks | Mentions **Outdoorer** offers | No link or booking |
+| Browser tab title | Yes | All pages | Shows **Hairyblo** | Works |
+| Search | **No** | — | — | — |
+| Filters or sort | **No** | — | — | — |
+| Breadcrumbs | **No** | — | — | — |
+| Back-to-results link | **No** | — | — | — |
+| Map | **No** | — | — | — |
+| Photo gallery | **No** | — | — | — |
+| Reviews or ratings | **No** | — | — | — |
+| Testimonials | **No** | — | — | — |
+| FAQ | **No** | — | — | — |
+| Blog or articles | **No** | — | — | — |
+| Events calendar | **No** | — | — | — |
+| Wishlist or save | **No** | — | — | — |
+| Compare places | **No** | — | — | — |
+| Share buttons | **No** | — | — | — |
+| Newsletter | **No** | — | — | — |
+| Notifications | **No** | — | — | — |
+| Promotions | **No** | — | — | — |
+| Discounts or promo codes | **No** | — | — | — |
+| Loyalty programme | **No** | — | — | — |
+| Referral programme | **No** | — | — | — |
+| Gift cards | **No** | — | — | — |
+| Memberships | **No** | — | — | — |
+| Accounts | **No** | — | — | — |
+| Basket | **No** | — | — | — |
+| Checkout | **No** | — | — | — |
+| Payment | **No** | — | — | — |
+| Booking | **No** | — | — | — |
+| Order tracking | **No** | — | — | — |
+| Support or live chat | **No** | — | — | — |
+| Contact email or phone | **No** | — | — | — |
+| Terms and conditions | **No** | — | — | — |
+| Privacy policy | **No** | — | — | — |
+| Refund policy | **No** | — | — | — |
+| Cancellation policy | **No** | — | — | — |
+| Delivery information | **No** | — | — | — |
+| Accessibility statement | **No** | — | — | — |
+| Language selector | **No** | — | — | — |
+| Currency selector | **No** | — | — | — |
+| Cookie notice | **No** | — | — | — |
+
+### 14.2 Navigation
+
+The header is the only persistent navigation. It has six items, all of which are anchors or scroll controls rather than separate pages. **HOME** is always highlighted, including on category pages. The **DESTINATIONS** menu is the only dropdown.
+
+There is no logo in the header, no search, no account link and no basket. On mobile, the six items collapse into a hamburger panel that stays open after a section is selected.
+
+### 14.3 Video and visual experience
+
+Two videos are used:
+
+- The hero video, approximately 30 seconds, shows the **HAIRYBLO** name carved in stone with grass and rain.
+- The **What We Do** video, approximately 24 seconds, shows postcard-style travel imagery.
+
+Both play automatically, are muted and loop. Neither has visible controls. The visual style is dark, cinematic and editorial, with yellow accents.
+
+### 14.4 Contact and social
+
+The contact form is the only interactive data-entry feature. It does not send, validate, confirm or store anything visible.
+
+The social links exist in the page but their icons are invisible. In the contact panel they point to **Wildnow Foundation** profiles on Facebook, Twitter/X, Instagram and YouTube. In the hero they point to a space, a blank value, the home page and another blank value.
+
+There is no email address, phone number, postal address, WhatsApp link, live chat or support form.
+
+### 14.5 Statistics and social proof
+
+The **Stats** section shows:
+
+- **33,000 Followers**
+- **100 Product Design**
+- **50 Job Event**
+- **10 Brand Deals**
+
+The labels are not explained and do not obviously relate to travel. The section heading is **“We are blowing up the medias”**. No source, date or methodology is given for the figures.
+
+### 14.6 Mobile experience
+
+The mobile site uses the same content in a single column. The hamburger menu opens a white panel with the five navigation items. The menu stays open after a selection. The **Culture and Heritage** and **Nature and Adventure** tiles overlap, hiding the first tile. The **What We Do** text remains clipped in places.
+
+### 14.7 External operator mentions
+
+The only mentions of third-party packages are inside **Hacks**:
+
+- **Outdoorer** day trip at **Ksh 4,000** for **Longonot**.
+- **Outdoorer** day trip at **Ksh 4,000** for **Sleeping Warrior**.
+- **Outdoorer** “day trip” at **Ksh 15,000** for **Mt Kenya**.
+- **Outdoorer** package at **Ksh 200,000** for **My Kilimanjaro**.
+
+There is no link, contact detail, availability, terms or disclosed relationship.
+
+### 14.8 Claims not supported by features
+
+| Claim in the copy | What exists |
+|---|---|
+| “Honest reviews” | No review feature, no ratings, no comments |
+| “Links to relevant websites” | No external place links; only social links |
+| “Comprehensive guides” | Partial records for 7 of 32 unique places |
+| “Expertly curated lists” | Four categories and ten activities, but only one category has detail |
+| “Start your adventure” | Returns to the previous panel; no adventure, booking or payment |
+| “Travel Smarter, Experience Deeper!” | A tagline, not a delivered service |
+
+### 14.9 Features that are absent but commonly expected
+
+Search, filtering, sorting, maps, galleries, reviews, ratings, testimonials, FAQs, blog content, events calendars, wishlists, comparison tools, share buttons, newsletters, notifications, promotions, discount codes, loyalty, referrals, gift cards, memberships, accounts, baskets, checkout, payment, booking, order tracking, support, contact details and policies are all absent.
+
+---
+
+## 15. User types and their experiences
+
+### 15.1 User types supported by the platform
+
+| User type | How they are identified | What they see | What they can do | Restrictions |
+|---|---|---|---|---|
+| **First-time visitor** | No account, no history | Full homepage and category pages | Browse, scroll, open categories, use the contact form | Cannot reach activities or packages |
+| **Returning visitor** | No recognition | Same as first-time | Same as first-time | No saved state |
+| **Mobile visitor** | Small screen | Hamburger menu, stacked sections | Same as desktop, with overlap defects | **Culture and Heritage** tile hidden |
+| **Desktop visitor** | Large screen | Full header, four tiles | Same as mobile, with clipped headings | Two headings clipped |
+| **Domestic Kenyan adult** | Citizen price tier | Same content | Read citizen prices for 7 places | No booking |
+| **Kenyan child** | Child price tier | Same content | Read child prices | Age not defined |
+| **East African visitor** | East African price tier at **Fort Jesus** | Same content | Read East African prices at one place | Country list not defined |
+| **Non-citizen / international visitor** | Non-citizen price tier | Same content | Read non-citizen prices, usually in USD | No visa or residency guidance |
+| **Social-media follower** | Arrives via social link | Homepage or category page | Same as visitor | Social icons invisible |
+| **Prospective partner or operator** | Mentioned only as **Outdoorer** | No partner page | Nothing | No contact route |
+| **Registered customer** | Not supported | Not applicable | Not applicable | No registration |
+| **Administrator** | No visible interface | Not applicable | Not applicable | No admin area |
+
+### 15.2 What is the same for every user type
+
+Every user type sees the same content and hits the same dead end. There is no personalisation, no segmentation, no gated content and no differentiated journey beyond the price labels.
+
+### 15.3 Three illustrative personas
+
+**Persona 1 — Wanjiru, a Kenyan culture traveller**
+
+Wanjiru wants a weekend culture trip near Nairobi. She opens the homepage, chooses **Culture and Heritage**, and sees **“Loading...”**. She cannot see **Longonot**, **Fort Jesus** or the galleries. She tries the contact form and gets no reply. She leaves.
+
+**Persona 2 — Lukas, an international visitor**
+
+Lukas is planning a Kenya trip from Germany. He finds Hairyblo through a search result. He reads the promise of guides and reviews, chooses **Nature and Adventure**, and sees **“Loading...”**. He cannot see the non-citizen prices or the **Mt Kenya** tiers. He cannot tell whether Hairyblo is a booking site. He leaves.
+
+**Persona 3 — Achieng, a returning user**
+
+Achieng bookmarked the **Relaxation and Wellness** page. When she returns, the page shows **“Loading...”**. There is no account, no saved place and no way to continue. She leaves.
+
+### 15.4 What a user type cannot do
+
+No user type can:
+
+- Obtain a package.
+- Book a place.
+- Pay.
+- Receive a confirmation.
+- Create an account.
+- Save a place.
+- Review a place.
+- Contact Hairyblo successfully.
+- Read terms, privacy or refund policies.
+
 <!-- APPEND -->
