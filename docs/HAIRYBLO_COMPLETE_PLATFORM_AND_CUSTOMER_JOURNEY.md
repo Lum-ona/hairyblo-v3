@@ -2577,4 +2577,142 @@ flowchart TD
 - A green node is a working page.
 - A yellow node is a designed page that cannot currently be reached.
 
+---
+
+## 18. Platform gaps and observations
+
+### A. Confirmed issues
+
+These issues were directly observed on the live site or are unambiguously present in the catalogue.
+
+| # | Observation | Evidence | Customer impact |
+|---|---|---|---|
+| A1 | Every category page shows **“Loading...”** indefinitely. | Live site; 12-second wait; all four categories. | The customer cannot reach any activity or place. |
+| A2 | No package can be obtained. | No booking, basket, checkout or payment control anywhere. | The platform cannot fulfil its apparent purpose. |
+| A3 | Direct category links also show **“Loading...”**. | Live site. | Shared or bookmarked category links fail. |
+| A4 | Direct activity links produce a blank page. | Live site; background error. | Shared activity links are unusable. |
+| A5 | Direct place links show only **“Location:”**. | Live site. | Shared place links lose all content. |
+| A6 | Unknown addresses show only the header. | Live site. | A mistyped link gives no explanation or recovery. |
+| A7 | The contact form discards the message and reloads the page. | Live site; page reloads with `?`; fields clear. | Customers believe they have made contact when they have not. |
+| A8 | No contact email, phone number, address or hours. | Live site. | Customers have no reliable contact channel. |
+| A9 | The logo in the contact panel is broken. | Live site; image area empty. | The brand panel looks unfinished. |
+| A10 | Social icons are invisible in the hero and contact panel. | Live site; clickable areas have no size. | Social proof and contact routes are hidden. |
+| A11 | Hero social links go to a space, a blank value or the home page. | Live site. | The icons would not work even if visible. |
+| A12 | No footer is displayed on any page. | Live site. | No copyright, policy links, contact details or social links at the bottom. |
+| A13 | On mobile, the **Culture and Heritage** tile is covered by the **Nature and Adventure** tile. | Live site at 390 × 844; both tiles occupy the same position. | A whole category is invisible and unclickable. |
+| A14 | The mobile menu stays open after a section is selected. | Live site. | The selected section is covered by the menu. |
+| A15 | On desktop, the **Culture and Heritage** heading is off-screen and the **Urban Exploration** heading is above its tile. | Live site at 1440 × 900. | Two categories are hard to identify. |
+| A16 | The **What We Do** text is clipped at the right edge on desktop. | Live site at 1440 × 900. | Part of the brand message is unreadable. |
+| A17 | **HOME** stays highlighted on every inner page. | Live site. | The customer cannot tell where they are. |
+| A18 | There is no search, filter or sort. | Live site; no controls. | The catalogue cannot be explored beyond four tiles. |
+| A19 | Reviews and testimonials are claimed but do not exist. | Homepage copy; no review feature. | The promise is not delivered. |
+| A20 | Links to relevant websites are claimed but do not exist. | Homepage copy; no external place links. | The promise is not delivered. |
+| A21 | No terms, privacy, refund, cancellation or delivery policy. | Live site. | Customers have no rights or expectations documented. |
+| A22 | **“Start your adventure”** only returns to the previous panel. | Activity page design. | The label promises an action that does not happen. |
+| A23 | **Ardhi gallery** appears twice in **Museums and Galleries**. | Catalogue. | The list looks duplicated and unmaintained. |
+| A24 | Some place images are reused for different places. | Catalogue; **WINGTSUN KUNG FU** uses the **Meditation** image; **Oloolua nature trail** uses the **Karura** image. | The catalogue looks inaccurate. |
+| A25 | 25 of 33 place entries have no location, price, timings or advice. | Catalogue. | Most of the catalogue cannot support a decision. |
+| A26 | The **direction** note is recorded but never displayed. | Catalogue and location page design. | Useful route guidance is hidden. |
+| A27 | Free places show **0** instead of **Free**. | Catalogue. | Customers may read the price as missing. |
+| A28 | No breadcrumb, back button or return-to-results control. | Inner pages. | Customers must rely on the browser. |
+| A29 | The **GET IN TOUCH** header item is a plain text block, not a link. | Live site. | Keyboard users cannot reach it. |
+| A30 | The **Stats** labels **Product Design**, **Job Event** and **Brand Deals** do not describe travel or customer value. | Homepage. | The social proof is confusing. |
+
+### B. Potential issues
+
+These require further verification or depend on conditions that could not be tested.
+
+| # | Observation | Why it is uncertain |
+|---|---|---|
+| B1 | Restoring the catalogue service may not be enough to make activity cards appear. | The page has never displayed them in the inspected build, so the full path cannot be confirmed. |
+| B2 | Prices may be out of date. | No date or validity period is shown. |
+| B3 | **Fort Jesus** non-citizen prices are in **KES**, while other parks use **USD**. | It may be intentional, but it is inconsistent and unexplained. |
+| B4 | **My Kilimanjaro** is in Tanzania but appears under **Culture and Heritage in Kenya**. | It may be a regional East Africa choice, but it is not explained. |
+| B5 | The **Mt Kenya** “day trip” at Ksh 15,000 conflicts with the 3-6 day packages. | It may refer to a different product, but the platform does not say. |
+| B6 | The social links point to **Wildnow Foundation**. | The relationship between Hairyblo and Wildnow is not explained. |
+| B7 | The **Outdoorer** relationship is undisclosed. | Hairyblo may receive a commission or may simply mention an operator. No evidence either way. |
+| B8 | Autoplay may fail on some mobile devices or battery-saver modes. | Not tested across devices; the videos may show a still frame or black area. |
+| B9 | The preloader may delay content on slow connections. | It is time-based, not progress-based. |
+| B10 | Invisible social icons may be mistaken for missing content. | The link areas exist but cannot be seen. |
+| B11 | The contact form may be mistaken for a working channel. | It provides no failure message. |
+| B12 | Some text may clip at other screen widths. | Only 1440 × 900 and 390 × 844 were tested. |
+| B13 | Duplicate **Ardhi gallery** may create duplicate links or keys. | Not visible on the live site, but present in the catalogue. |
+| B14 | The **Stats** figures may be outdated or unsourced. | No date or source is shown. |
+
+### C. Missing information
+
+These are details a customer would need but the platform does not disclose.
+
+| # | Missing information |
+|---|---|
+| C1 | What each entry fee includes. |
+| C2 | What each **Mt Kenya** package includes. |
+| C3 | The age range for a child ticket. |
+| C4 | The proof required for citizen, East African or non-citizen pricing. |
+| C5 | Whether prices include taxes or park fees. |
+| C6 | Whether prices are current and how long they are valid. |
+| C7 | Opening days, holiday closures and seasonal variations. |
+| C8 | Whether a place must be booked in advance. |
+| C9 | Availability for a specific date or time. |
+| C10 | Meeting points, pickup points and arrival times. |
+| C11 | Whether transport is included or can be arranged. |
+| C12 | Whether guides, porters or equipment are included. |
+| C13 | Accommodation standard and room types for multi-day packages. |
+| C14 | Meal arrangements and dietary options. |
+| C15 | Cancellation, change and refund rules. |
+| C16 | Payment methods and timing of charges. |
+| C17 | A contact email, phone number or address. |
+| C18 | A privacy notice explaining how contact-form data is used. |
+| C19 | Terms and conditions of sale. |
+| C20 | Accessibility information for each place. |
+| C21 | Safety, health and insurance requirements. |
+| C22 | The identity and licensing of third-party operators. |
+| C23 | Whether Hairyblo earns a commission. |
+| C24 | Student, group, family or senior discounts. |
+| C25 | The duration of a day trip or entry ticket. |
+| C26 | What the customer receives after paying. |
+| C27 | Whether Hairyblo is a booking platform, an agent or a publisher. |
+| C28 | How to complain or escalate an issue. |
+
+### D. Content inconsistencies and quality issues
+
+| # | Observation | Where |
+|---|---|---|
+| D1 | **My Kilimanjaro** is the place name, but the location is **MT KILIMANJARO**. | Culture and Heritage / Hiking |
+| D2 | **Motorcross** is spelled with one “t”. | Nature and Adventure / Adrenalin Activities |
+| D3 | **WINGTSUN KUNG FU** is fully capitalised while other place names are in sentence case. | Relaxation and Wellness / Health Exercises |
+| D4 | **Ngare ndare canopy walk** is not capitalised consistently. | Nature and Adventure / Nature activities |
+| D5 | **“We are blowing up the medias”** uses a non-standard plural. | Stats |
+| D6 | **“Lace up their boots”** uses the wrong pronoun for “you”. | Hiking description |
+| D7 | **“activities like.”** ends a sentence without a list. | Nature activities description |
+| D8 | **Ardhi gallery** appears twice. | Museums and Galleries |
+| D9 | **WINGTSUN KUNG FU** uses the **Meditation** image. | Health Exercises |
+| D10 | **Oloolua nature trail** uses the **Karura** image. | Nature Walks |
+| D11 | **Fort Jesus** uses **KES** for non-citizens while other parks use **USD**. | Museums and Galleries |
+| D12 | **Mt Kenya** is called a “day trip” in the Outdoorer hack while the packages run for 3-6 days. | Mt Kenya |
+| D13 | **My Kilimanjaro** citizen and non-citizen prices use different currencies without an exchange rate. | Hiking |
+| D14 | **“Pricings”** is not standard English. | Location page |
+| D15 | **“Perfect for  explorers”** contains a double space. | Museums and Galleries description |
+| D16 | **“Chagga people..”** ends with two full stops. | My Kilimanjaro |
+| D17 | Some tips use inconsistent spacing after colons. | Longonot, Sleeping Warrior |
+| D18 | The **“Affordable Packages”** hack sometimes describes a free or minimal-fee experience, not a package. | Galleries |
+
+### E. What works well
+
+The platform has real strengths:
+
+- A clear, memorable brand name and tagline.
+- A strong visual identity with video, photography and yellow accents.
+- A simple four-category structure that is easy to understand.
+- A working hover dropdown for categories.
+- Smooth scrolling navigation.
+- Two atmospheric videos.
+- Animated counters and reveal effects that make the homepage feel alive.
+- Detailed, practical records for seven places, including prices, timings, reasons, tips and hacks.
+- A contact form that is visually clear, even though it does not send.
+- A mobile menu that opens and closes.
+- No intrusive pop-ups, no autoplay sound and no aggressive marketing.
+
+The content skeleton is good. The customer experience is not finished.
+
 <!-- APPEND -->
