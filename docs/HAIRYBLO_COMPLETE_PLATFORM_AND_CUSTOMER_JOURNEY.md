@@ -269,4 +269,112 @@ The experience feels like a brand showcase. It does not feel like a shop, a book
 - It is **not** a support service: there is no contact email, phone number, chat or ticket system.
 - It is **not** a policy-driven service: there are no terms, privacy or refund policies.
 
+---
+
+## 3. Complete page inventory
+
+### 3.1 Page families
+
+| # | Page family | Web address | How a customer reaches it | Live status | Customer purpose |
+|---|---|---|---|---|---|
+| 1 | **Home** | `/` | Direct visit, search result, social link, header **HOME** | **Live and working** | Understand the brand and choose a category. |
+| 2 | **Category page** | `/activities/culture-and-heritage`, `/activities/nature-and-adventure`, `/activities/urban-exploration`, `/activities/relaxation-and-wellness` | Category tile; **DESTINATIONS** dropdown | **Live but blocked** | Browse activity cards inside a theme. |
+| 3 | **Activity page** | `/activities/{category}/{activity}` | Activity card on a category page | **Implemented, not reachable**; direct visits show a blank page | Read about an activity and see its places. |
+| 4 | **Location page** | `/activities/{category}/{activity}/{location}` | Highlight card or location name on an activity page | **Implemented, not reachable**; direct visits show only **“Location:”** | Read fees, timings, tips, hacks and reasons to visit. |
+| 5 | **Unknown address** | Any other address | Mistyped or shared link | **No 404 page**; header only | Nothing; no explanation is given. |
+| 6 | **Contact section** | Section of `/`, not a separate page | **GET IN TOUCH** | **Live but non-functional** | Send a message to Hairyblo. |
+| 7 | **Account pages** | None | None | **Not present** | Would manage profile, orders and bookings. |
+| 8 | **Checkout and payment pages** | None | None | **Not present** | Would pay for a package. |
+| 9 | **Confirmation pages** | None | None | **Not present** | Would confirm an order or booking. |
+| 10 | **Policy pages** | None | None | **Not present** | Would explain terms, privacy, refunds and cancellations. |
+
+### 3.2 The ten activity pages
+
+Each activity belongs to one category. The address slug is created from the activity name, but the links that would produce these addresses never appear because the category pages do not load.
+
+| # | Activity name | Parent category | Intended address | Status |
+|---|---|---|---|---|
+| 1 | **Hiking** | Culture and Heritage | `/activities/culture-and-heritage/hiking` | Implemented, not reachable |
+| 2 | **Museums and Galleries** | Culture and Heritage | `/activities/culture-and-heritage/museums-and-galleries` | Implemented, not reachable |
+| 3 | **Cultural Festival** | Culture and Heritage | `/activities/culture-and-heritage/cultural-festival` | Implemented, not reachable |
+| 4 | **Adrenalin Activities** | Nature and Adventure | `/activities/nature-and-adventure/adrenalin-activities` | Implemented, not reachable |
+| 5 | **Nature activities** | Nature and Adventure | `/activities/nature-and-adventure/nature-activities` | Implemented, not reachable |
+| 6 | **Hotels And Restaurants** | Urban Exploration | `/activities/urban-exploration/hotels-and-restaurants` | Implemented, not reachable |
+| 7 | **Nightlife** | Urban Exploration | `/activities/urban-exploration/nightlife` | Implemented, not reachable |
+| 8 | **Health Exercises** | Relaxation and Wellness | `/activities/relaxation-and-wellness/health-exercises` | Implemented, not reachable |
+| 9 | **Nature Walks** | Relaxation and Wellness | `/activities/relaxation-and-wellness/nature-walks` | Implemented, not reachable |
+| 10 | **Relaxation Activities** | Relaxation and Wellness | `/activities/relaxation-and-wellness/relaxation-activities` | Implemented, not reachable |
+
+### 3.3 Sections of the home page
+
+These are not separate pages. They are vertical sections on `/`.
+
+| # | Section | Exact heading or label | Navigation route | Status |
+|---|---|---|---|---|
+| 1 | **Header** | **HOME**, **DESTINATIONS**, **ABOUT US**, **WHAT WE DO**, **STATS**, **GET IN TOUCH** | Fixed at the top of every page | Live and working |
+| 2 | **Hero** | **“Travel Smarter, Experience Deeper!”** | Top of `/` | Live and working |
+| 3 | **About** | **About** | **ABOUT US** | Live and working |
+| 4 | **What We Do** | **Unveiling Travel Secrets** | **WHAT WE DO** | Live and working |
+| 5 | **Destinations** | **Culture and Heritage**, **Nature and Adventure**, **Urban Exploration**, **Relaxation and Wellness** | **DESTINATIONS** | Live as a picker; destinations themselves are blocked |
+| 6 | **Stats** | **We are blowing up the medias** | **STATS** | Live and working |
+| 7 | **Contact** | **Hairyblo** | **GET IN TOUCH** | Live but non-functional |
+| 8 | **Footer** | None | None | **Not displayed** |
+
+### 3.4 Page families that do not exist
+
+The following page families are commonly expected on a platform that offers packages. None of them exists:
+
+- Registration
+- Login
+- Password recovery
+- Customer dashboard
+- Profile
+- Address book
+- Order history
+- Booking management
+- Payment history
+- Notifications
+- Support or help centre
+- Frequently asked questions
+- Terms and conditions
+- Privacy policy
+- Refund and cancellation policy
+- Delivery or fulfilment information
+- Search results
+- Category filtering
+- Package detail and purchase
+- Checkout
+- Payment
+- Order confirmation
+- 404 / page not found
+
+### 3.5 How the pages connect
+
+The intended relationship between pages is linear:
+
+```text
+Home
+  → Category page
+      → Activity page
+          → Location page
+```
+
+The actual relationship is broken at the second step:
+
+```text
+Home
+  → Category page
+      → "Loading..." (no onward link)
+```
+
+The only other live paths from the home page are:
+
+- **Header navigation** → scrolls to a home-page section.
+- **DESTINATIONS dropdown** → category page → **“Loading...”**.
+- **Contact form** → page reload, message lost.
+- **Social icons** → invisible or non-working.
+- **Unknown address** → header only.
+
+There is no breadcrumb, no back button and no “return to results” control on any inner page. A customer who reaches an inner page must use the header or the browser back button.
+
 <!-- APPEND -->
