@@ -1152,4 +1152,180 @@ These are the only named multi-day packages in the catalogue. The platform does 
 
 **Note:** The place is in Tanzania but sits inside the **Culture and Heritage in Kenya** category. This is a catalogue inconsistency, documented in [Section 18](#18-platform-gaps-and-observations).
 
+#### 5.4.5 Nairobi contemporary art gallery
+
+| Item | Detail |
+|---|---|
+| **Place name** | **Nairobi contemporary art gallery** |
+| **Category** | **Culture and Heritage** |
+| **Activity** | **Museums and Galleries** |
+| **Location label** | **ROSSLYN RIVIERA MALL** |
+| **Opening time** | **10:00am** |
+| **Closing time** | **6:00pm** |
+| **Practical detail** | Full record |
+| **Live reachability** | Not reachable |
+
+**Prices**
+
+| Visitor category | Currency | Adult | Child |
+|---|---|---|---|
+| Citizens | KES | 0 | 0 |
+| Non-citizens | USD | 0 | 0 |
+
+A price of **0** appears to mean free entry. The platform does not use the word **Free**; it displays zero amounts. The tips say that some events and exhibitions are free or have a minimal fee.
+
+**Why visit**
+
+- **Vibrant Art Scene:** “Immerse yourself in the dynamic world of contemporary African art. Discover works by emerging and established artists that reflect the vibrant culture and creativity of Nairobi.”
+- **Inspiring Exhibitions:** “Experience rotating exhibitions showcasing a diverse range of mediums, including painting, sculpture, photography, and digital art. Each visit offers something new and exciting!”
+- **Cultural Hub:** “Engage with Nairobi’s art community through artist talks, workshops, and events. It's a fantastic opportunity to learn, network, and be inspired by local talent.”
+- **Unique Space:** “Located in the Rosslyn Riviera Mall, the gallery offers a modern, welcoming space perfect for a leisurely day of art appreciation. Enjoy the blend of art and architecture!”
+- **Educational Opportunities:** “Participate in educational programs and guided tours designed to deepen your understanding of contemporary art. Perfect for students, art enthusiasts, and curious minds.”
+
+**Tips**
+
+- **Timings:** On Saturdays it's opened from 11am, and on Sunday its only opened The First sundays of every month
+- **Best Time to Visit:** Weekdays or early weekends to avoid crowds and have a more intimate experience.
+- **What to Pack:** A notebook for jotting down thoughts, a camera for capturing your favorite pieces, and an open mind.
+- **Duration:** Plan to spend 1-2 hours to fully appreciate the exhibits and participate in any available activities.
+- **Stay Updated:** Check the gallery’s website or social media for current exhibitions and event schedules.
+
+**Hacks**
+
+- **Join a Tour:** Enhance your visit with a guided tour to gain deeper insights into the art and artists.
+- **Attend Events:** Look out for special events like artist talks and workshops to engage more with the art community.
+- **Affordable Packages:** Many events and exhibitions are free or have a minimal entry fee, making it an accessible cultural experience.
+
+**Direction (recorded but not displayed)**
+
+> “Located in the Rosslyn Riviera Mall, the Nairobi Contemporary Art Institute is easily accessible from Nairobi’s city center. Use public transportation or ride-sharing services for convenience.”
+
+**What is included:** Entry only, apparently free. The platform does not state whether guided tours or events cost extra.
+
+**How it is obtained:** Not through Hairyblo. No booking is required or offered.
+
+**Conditions:** None stated. The Saturday and first-Sunday timing notes are in the tips, not in the main timings field.
+
+#### 5.4.6 Ardhi gallery
+
+| Item | Detail |
+|---|---|
+| **Place name** | **Ardhi gallery** |
+| **Category** | **Culture and Heritage** |
+| **Activity** | **Museums and Galleries** |
+| **Location label** | **Ole-Sangale Link Rd, Nairobi** |
+| **Opening time** | **10:00am** |
+| **Closing time** | **8:00pm** |
+| **Practical detail** | Full record |
+| **Live reachability** | Not reachable |
+
+**Prices**
+
+| Visitor category | Currency | Adult | Child |
+|---|---|---|---|
+| Citizens | KES | 0 | 0 |
+| Non-citizens | USD | 0 | 0 |
+
+A price of **0** appears to mean free entry. The platform does not use the word **Free**.
+
+**Why visit**
+
+- **Diverse Art Collections:** “Explore a wide range of artworks from both emerging and established artists. From traditional African art to modern contemporary pieces, there’s something for everyone.”
+- **Engaging Exhibitions:** “Experience rotating exhibitions that showcase the rich cultural heritage and contemporary creativity of Nairobi. Every visit promises new and inspiring works.”
+- **Cultural Experience:** “Connect with Nairobi’s vibrant art community through artist talks, workshops, and special events. Gain insights into the stories and inspirations behind the art.”
+- **Unique Venue:** “Situated in a charming and accessible location, Ardhi Gallery offers a welcoming space where art and culture come together. It’s perfect for a relaxed and enriching outing.”
+- **Educational Programs:** “Participate in guided tours and educational programs designed to enhance your understanding and appreciation of art. Ideal for students, art enthusiasts, and curious visitors.”
+
+**Tips**
+
+- **Best Time to Visit:** Weekdays or early weekends for a quieter experience.
+- **What to Pack:** A notebook for your thoughts, a camera to capture favorite pieces, and an open mind to fully enjoy the art.
+- **Duration:** Plan to spend 1-2 hours to explore the exhibits and engage in any available activities.
+- **Stay Updated:** Follow Ardhi Gallery’s website or social media for current exhibitions and event schedules.
+
+**Hacks**
+
+- **Join a Tour:** Enhance your visit with a guided tour to gain deeper insights into the artworks and artists.
+- **Attend Events:** Look out for special events such as artist talks and workshops to immerse yourself in the art community.
+- **Affordable Packages:** Many exhibitions and events are free or have a minimal entry fee, making it an accessible cultural experience.
+
+**Direction (recorded but not displayed)**
+
+> “Conveniently located in Nairobi, Ardhi Gallery is easily accessible by public transportation or ride-sharing services. Plan your route for a smooth and hassle-free visit.”
+
+**What is included:** Entry only, apparently free. No details on paid events or tours.
+
+**How it is obtained:** Not through Hairyblo.
+
+**Conditions:** None stated.
+
+**Duplicate entry:** The same **Ardhi gallery** record appears a second time in the **Museums and Galleries** list. The duplicate repeats the same title, location, image, fees, timings, reasons, tips and hacks.
+
+#### 5.4.7 Fort Jesus
+
+| Item | Detail |
+|---|---|
+| **Place name** | **Fort Jesus** |
+| **Category** | **Culture and Heritage** |
+| **Activity** | **Museums and Galleries** |
+| **Location label** | **Mombasa City on the coast of Kenya** |
+| **Opening time** | **8:00am** |
+| **Closing time** | **5:30pm** |
+| **Practical detail** | Full record |
+| **Live reachability** | Not reachable |
+
+**Prices**
+
+| Visitor category | Currency | Adult | Child |
+|---|---|---|---|
+| Citizens | KES | 200 | 100 |
+| East Africans | KES | 400 | 200 |
+| Non-citizens | KES | 1,200 | 600 |
+
+This is the only place in the catalogue with an **East Africans** price tier. All three tiers are shown in **KES**, unlike the other parks, which use **USD** for non-citizens.
+
+**Why visit**
+
+- **Rich History:** “Step back in time and discover the fascinating history of Fort Jesus, a UNESCO World Heritage Site. Learn about its role in the defense of Mombasa and its significance during the colonial era.”
+- **Architectural Masterpiece:** “Marvel at the impressive 16th-century Portuguese architecture. The fort’s design, with its star-shaped layout and sturdy walls, is a testament to historical military engineering.”
+- **Cultural Insights:** “Dive into the diverse cultural influences that have shaped Mombasa. From Portuguese to Omani and British rule, Fort Jesus offers a window into the city’s multicultural past.”
+- **Museum Collections:** “Explore the museum housed within the fort, featuring artifacts, pottery, and exhibits that chronicle the region’s history. A must-see for history buffs and curious minds alike.”
+- **Stunning Views:** “Enjoy breathtaking views of the Indian Ocean from the fort’s vantage points. It’s a perfect spot for photography and soaking in the scenic beauty of Mombasa.”
+
+**Tips**
+
+- **Best Time to Visit:** Early morning or late afternoon to avoid the heat and enjoy a more pleasant experience.
+- **What to Pack:** Comfortable walking shoes, a hat, sunscreen, water, and a camera to capture the stunning views and historical details.
+- **Duration:** Plan to spend 2-3 hours to fully explore the fort and museum exhibits.
+- **Stay Updated:** Check the Fort Jesus website or local listings for any special events or guided tours available during your visit.
+
+**Hacks**
+
+- **Join a Tour:** Enhance your visit with a guided tour to gain deeper insights into the fort’s history and significance.
+- **Attend Events:** Look out for cultural events, reenactments, and exhibitions held at the fort for an enriched experience.
+- **Affordable Entry:** Entry fees are reasonable, and discounts may be available for students and groups.
+
+**Direction (recorded but not displayed)**
+
+> “Located in the heart of Mombasa, Fort Jesus is easily accessible by public transportation, taxis, or ride-sharing services. Plan your route for a smooth and enjoyable visit.”
+
+**What is included:** The platform does not state what the entry fee covers. It mentions a museum inside the fort but does not say whether the museum is included.
+
+**How it is obtained:** Not through Hairyblo.
+
+**Conditions:** Citizen, East African and non-citizen prices. No definitions of residency or proof are given. Student and group discounts are mentioned in the hacks but not quantified.
+
+#### 5.4.8 Ardhi gallery — second listing
+
+The **Ardhi gallery** record appears twice inside **Museums and Galleries**. The second listing is identical to the first:
+
+- Same title: **Ardhi gallery**
+- Same location: **Ole-Sangale Link Rd, Nairobi**
+- Same image
+- Same prices: 0 for citizens and non-citizens
+- Same timings: **10:00am** to **8:00pm**
+- Same reasons, tips and hacks
+
+This is treated as a duplicate rather than a separate offering.
+
 <!-- APPEND -->
