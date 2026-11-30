@@ -1873,4 +1873,276 @@ At step 10, the path stops again. There is no booking or purchase control. The c
 
 Hairyblo does not provide the venue's phone number, email address, website link or booking link. For seven places it provides a direction note, but that note is not displayed on the page. The customer is therefore dependent on external search even for the information Hairyblo has recorded.
 
+---
+
+## 10. Registration and authentication journey
+
+### 10.1 Summary
+
+Hairyblo has no registration, login, password recovery, social login or account area. A customer cannot create an identity on the platform. Browsing is entirely anonymous, and there is no guest checkout because there is no checkout.
+
+### 10.2 Account features and their status
+
+| Feature | Present? | Where | What the customer experiences |
+|---|---|---|---|
+| Registration page | **No** | None | No way to create an account |
+| Registration form | **No** | None | No name, email or password fields |
+| Login page | **No** | None | No way to sign in |
+| Login form | **No** | None | No email or password fields |
+| Password recovery | **No** | None | No “forgot password” link |
+| Social login | **No** | None | No Google, Facebook or Apple sign-in |
+| Email verification | **No** | None | No verification message |
+| Guest checkout | **No** | None | No checkout of any kind |
+| Account menu | **No** | Header | No account icon or name |
+| Profile page | **No** | None | No place to view or edit details |
+| Saved details | **No** | None | No saved name, email, phone or address |
+| Saved payment methods | **No** | None | No payment methods |
+| Logout | **No** | None | No session to end |
+| Account deletion | **No** | None | No account to delete |
+
+### 10.3 What information is requested from a customer
+
+| Situation | Information requested | Is it stored or sent? |
+|---|---|---|
+| Browsing any page | None | Not applicable |
+| Contact form | **Name**, **Subject**, **Message** | No; the form reloads and the message is lost |
+| Newsletter sign-up | None, because no newsletter exists | Not applicable |
+| Account creation | None, because no account exists | Not applicable |
+| Booking | None, because no booking exists | Not applicable |
+| Payment | None, because no payment exists | Not applicable |
+
+The contact form does not ask for an email address, so even if the message were delivered, Hairyblo would have no way to reply.
+
+### 10.4 Does authentication interrupt the purchasing journey?
+
+No. There is no authentication step to interrupt the journey. A customer is never asked to sign in, create an account or verify an email address.
+
+This is not a convenience feature. It is a consequence of there being no purchasing journey and no account system.
+
+### 10.5 Does a customer return to their original selection after logging in?
+
+No. There is no login and no selection to return to. A customer cannot save a category, activity or place before leaving the site.
+
+### 10.6 What restrictions exist for anonymous customers?
+
+None are stated. Anonymous customers can see everything that any customer can see. There is no members-only content, no gated guide, no account-only price and no loyalty tier.
+
+The absence of accounts means anonymous customers also cannot save a place for later, receive a confirmation, view an order, manage a booking, contact support through an account, or receive personalised recommendations.
+
+### 10.7 What a customer might expect versus what exists
+
+| Customer expectation | Reality |
+|---|---|
+| “I can create an account to save my trip.” | No account exists. |
+| “I can sign in with Google.” | No social login exists. |
+| “I can reset my password.” | No password system exists. |
+| “I can see my orders.” | No orders exist. |
+| “I can save my details for next time.” | Nothing is saved. |
+| “I can log out.” | No session exists. |
+| “I can delete my data.” | No account or data area exists. |
+
+---
+
+## 11. Checkout and payment journey
+
+### 11.1 Summary
+
+There is no checkout and no payment. No customer can pay Hairyblo for anything. The only prices on the platform are informational attraction fees and package tiers.
+
+### 11.2 Checkout elements and their status
+
+| Element | Present? | Where | What the customer experiences |
+|---|---|---|---|
+| Basket or cart icon | **No** | Header | No way to collect items |
+| Add to cart | **No** | Any page | No control to add a package |
+| Buy now | **No** | Any page | No purchase control |
+| Book now | **No** | Any page | No booking control |
+| Reserve | **No** | Any page | No reservation control |
+| Order summary | **No** | None | No summary of selections |
+| Quantity selector | **No** | None | No number of travellers |
+| Date selector | **No** | None | No travel date |
+| Time selector | **No** | None | No time slot |
+| Customer details form | **No** | None | No name, email or phone collection |
+| Billing address | **No** | None | No billing details |
+| Delivery or pickup | **No** | None | No fulfilment choice |
+| Promo code | **No** | None | No discount field |
+| Gift card | **No** | None | No gift card field |
+| Taxes and fees | **No** | None | No tax or fee disclosure |
+| Payment method selection | **No** | None | No card, mobile money, bank or wallet option |
+| Card form | **No** | None | No card fields |
+| Payment instructions | **No** | None | No instructions |
+| Payment confirmation | **No** | None | No confirmation |
+| Receipt | **No** | None | No receipt |
+| Order reference | **No** | None | No reference |
+| Failure message | **No** | None | No failure handling |
+| Retry payment | **No** | None | No retry path |
+
+### 11.3 Order summary
+
+No order summary exists because no order can be created. A customer cannot see what they selected, the number of travellers, the date or time, the subtotal, any discount, any tax, any service fee, the total, or the currency of the total.
+
+### 11.4 Package pricing
+
+The only prices are the attraction fees and **Mt Kenya** tiers documented in [Section 5](#5-complete-package-and-service-catalogue). They are displayed as text inside place records. They are not connected to a basket, a checkout or a payment.
+
+### 11.5 Additional charges
+
+The platform does not disclose any additional charges. It also does not state that there are none. A customer cannot tell whether the displayed price is final.
+
+Possible charges that are not addressed: booking fee, service fee, payment processing fee, tax or VAT, park entry fee on top of a package, guide fee, porter fee, transport, accommodation, meals, equipment rental, insurance and cancellation fee.
+
+### 11.6 Discounts and promotional codes
+
+There is no discount mechanism and no promotional code field. The only discount reference is a general line in the **Fort Jesus** hacks: “discounts may be available for students and groups”. The amount, eligibility and how to claim are not stated.
+
+### 11.7 Taxes and other fees
+
+No tax, VAT, service charge or government levy is disclosed. The platform does not say whether the displayed prices include tax.
+
+### 11.8 Available payment methods
+
+None. The platform does not list or support credit or debit card, mobile money, bank transfer, PayPal or another wallet, cash on arrival, invoice or instalments.
+
+### 11.9 Payment instructions
+
+None. There is no “pay here”, “send to this number”, “pay on arrival” or “contact us to pay” instruction.
+
+### 11.10 Payment confirmation
+
+None. There is no confirmation screen, receipt, email, SMS or downloadable proof of payment.
+
+### 11.11 What happens when payment succeeds
+
+Nothing, because no payment can be initiated. There is no success path.
+
+### 11.12 What happens when payment fails
+
+Nothing, because no payment can be initiated. There is no failure path, no error message and no retry.
+
+### 11.13 What happens if a customer tries to pay
+
+There is no control to press. The customer cannot reach a payment page from any link, button or menu item. The closest control is **Start your adventure**, which returns to the activity description and does not start a payment.
+
+---
+
+## 12. Order confirmation and fulfilment
+
+### 12.1 Summary
+
+There is no order, so there is no confirmation and no fulfilment. A customer who obtains a travel experience based on Hairyblo's content does so entirely outside the platform.
+
+### 12.2 Confirmation elements and their status
+
+| Element | Present? | What the customer experiences |
+|---|---|---|
+| Confirmation page | **No** | No “thank you” or “booking confirmed” page |
+| Order reference | **No** | No reference number |
+| Booking reference | **No** | No booking number |
+| Confirmation message | **No** | No on-screen confirmation |
+| Confirmation email | **No** | No email is sent |
+| Confirmation SMS | **No** | No SMS is sent |
+| Confirmation WhatsApp | **No** | No messaging confirmation |
+| Booking status | **No** | No status such as pending, confirmed or cancelled |
+| Next instructions | **No** | No “what happens next” guidance |
+| Ticket | **No** | No downloadable or printable ticket |
+| Voucher | **No** | No voucher code |
+| QR code | **No** | No scannable code |
+| Calendar invitation | **No** | No calendar file |
+| Receipt | **No** | No payment receipt |
+| Cancellation link | **No** | No way to cancel |
+| Modification link | **No** | No way to change details |
+| Support contact | **No** | No support channel |
+
+### 12.3 Delivery and collection
+
+The platform does not offer delivery or collection because it does not sell a physical product. It also does not explain how a travel experience would be delivered. There is no meeting point, pickup time, pickup location, ticket collection point, check-in instruction, arrival instruction or emergency contact.
+
+The seven detailed places include a **direction** note, but it is not displayed on the location page. The customer cannot see even the route guidance that Hairyblo has recorded.
+
+### 12.4 Fulfilment
+
+There is no fulfilment process. Hairyblo does not confirm a place, reserve a slot, issue a ticket, notify a venue, notify an operator, arrange transport, arrange accommodation, provide a guide, provide insurance, track a trip or follow up after a trip.
+
+### 12.5 What the customer receives after a successful purchase or booking
+
+Nothing. No purchase or booking can be completed. If a customer arranges an experience directly with a venue or operator, Hairyblo is not involved and provides no confirmation, record or support.
+
+### 12.6 What happens after the contact form
+
+The customer fills in **Name**, **Subject** and **Message**, presses **Submit**, and the page reloads. The fields are cleared. No success message appears. No error message appears. No email is sent to the customer. The message is not delivered to a visible inbox or confirmation screen.
+
+A customer may believe they have contacted Hairyblo. In practice, the message is lost.
+
+### 12.7 What a customer should do instead
+
+1. Note the place name and location.
+2. Search for the place independently.
+3. Find the venue's or operator's contact details.
+4. Contact them directly.
+5. Arrange payment and confirmation outside Hairyblo.
+6. Make their own travel arrangements.
+
+Hairyblo provides no shortlist, no booking support and no after-sales support for this process.
+
+---
+
+## 13. Customer dashboard and account functionality
+
+### 13.1 Summary
+
+There is no customer dashboard. There is no account area, no profile, no order list, no booking list, no payment history and no support centre.
+
+### 13.2 Account features and their status
+
+| Feature | Present? | What the customer can do |
+|---|---|---|
+| Registration | **No** | Cannot create an account |
+| Login | **No** | Cannot sign in |
+| Password recovery | **No** | Cannot reset a password |
+| Profile management | **No** | Cannot view or edit a profile |
+| Personal information | **No** | Cannot store a name, email or phone |
+| Addresses | **No** | Cannot store an address |
+| Orders | **No** | Cannot view orders |
+| Purchases | **No** | Cannot view purchases |
+| Packages | **No** | Cannot view owned or booked packages |
+| Bookings | **No** | Cannot view bookings |
+| Appointments | **No** | Cannot view appointments |
+| Payment history | **No** | Cannot view payments |
+| Notifications | **No** | Cannot view notifications |
+| Preferences | **No** | Cannot set preferences |
+| Support | **No** | Cannot open a support request |
+| Logout | **No** | No session to end |
+| Account deletion | **No** | No account to delete |
+
+### 13.3 Logged-out versus logged-in experience
+
+There is only one experience: logged out. A customer cannot log in, so there is no logged-in view to compare.
+
+| Aspect | Logged-out customer | Logged-in customer |
+|---|---|---|
+| Exists? | Yes | **No such state** |
+| Home page | Full access | Not applicable |
+| Category pages | **“Loading...”** | Not applicable |
+| Place pages | Not reachable | Not applicable |
+| Saved places | None | Not applicable |
+| Orders | None | Not applicable |
+| Bookings | None | Not applicable |
+| Support | None | Not applicable |
+
+### 13.4 What customer data is held
+
+No customer account exists, so no profile data is held. The contact form collects **Name**, **Subject** and **Message**, but the form does not deliver the message and there is no privacy notice explaining what would happen to it.
+
+There is no visible privacy policy, data retention statement, cookie notice, consent record, marketing preference, right-to-delete process or data access request process.
+
+### 13.5 Customer service and administration
+
+There is no customer-facing support interface and no visible administration interface. A customer cannot open a ticket, start a chat, request a callback, report a problem, dispute a charge, request a refund or ask a question through a working channel.
+
+### 13.6 What this means for the customer
+
+The absence of a dashboard means the platform cannot support any of the normal expectations of a travel purchase: knowing what was bought, knowing when it happens, proving payment, changing a date, cancelling, getting help or leaving feedback.
+
+Because there is also no purchase, the dashboard's absence is consistent with the platform's current state: it is a content showcase, not a transaction service.
+
 <!-- APPEND -->
