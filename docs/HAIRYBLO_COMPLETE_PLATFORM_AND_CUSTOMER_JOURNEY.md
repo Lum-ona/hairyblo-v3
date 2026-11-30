@@ -901,7 +901,7 @@ This section documents every offering that exists in the catalogue, whether or n
 
 | # | Category | Exact title | Exact description | Activities | Place entries | Entries with practical detail |
 |---|---|---|---|---|---|---|
-| 1 | Culture and Heritage | **Culture and Heritage in Kenya** | “Kenya is a country rich in culture and heritage, offering numerous destinations that showcase its diverse traditions, history, and cultural landmarks. Here are some top activities in Kenya that highlight culture and heritage” | 3 | 11 | 7 entries, 6 unique |
+| 1 | Culture and Heritage | **Culture and Heritage in Kenya** | “Kenya is a country rich in culture and heritage, offering numerous destinations that showcase its diverse traditions, history, and cultural landmarks. Here are some top activities in Kenya that highlight culture and heritage” | 3 | 11 | 8 entries, 7 unique |
 | 2 | Nature and Adventure | **Nature and Adventure in Kenya** | “Get ready to explore the great outdoors with our Nature and Adventure category. This section is all about experiencing Kenya's natural beauty through thrilling adrenaline activities and serene nature experiences. Perfect for those who crave excitement and tranquility alike, these adventures promise to leave you with unforgettable memories.” | 2 | 6 | 0 |
 | 3 | Urban Exploration | **Urban Exploration** | “Dive into the vibrant urban life of Kenya with our Urban Exploration category. Explore bustling city activities, indulge in the best hotels and restaurants, enjoy various events, and experience the dynamic nightlife. Perfect for Kenyan Gen Z explorers ready to uncover the excitement of city living.” | 2 | 6 | 0 |
 | 4 | Relaxation and Wellness | **Relaxation and Wellness** | “Indulge in relaxation and wellness activities to unwind and rejuvenate in Kenya. This category offers a sanctuary for peace-seekers looking to recharge amidst tranquil settings and soothing treatments.” | 3 | 10 | 0 |
@@ -1507,7 +1507,7 @@ The only practical way to act on the catalogue would be for a customer to identi
 
 | Category | Focus | Audience named in the copy | Activities | Place entries | Detailed records | Priced places | Bookable through Hairyblo |
 |---|---|---|---|---|---|---|---|
-| **Culture and Heritage** | History, museums, festivals, hiking, heritage sites | “Kenyan explorers” | 3 | 11 | 7 entries, 6 unique | 5 paid places and 2 free galleries | No |
+| **Culture and Heritage** | History, museums, festivals, hiking, heritage sites | “Kenyan explorers” | 3 | 11 | 8 entries, 7 unique | 5 paid places and 2 free galleries | No |
 | **Nature and Adventure** | Adrenaline sports and nature experiences | “Thrill-seekers”, “nature lovers” | 2 | 6 | 0 | 0 | No |
 | **Urban Exploration** | City life, hotels, restaurants, nightlife | “Kenyan Gen Z explorers” | 2 | 6 | 0 | 0 | No |
 | **Relaxation and Wellness** | Exercise, nature walks, spa, boat rides | “Peace-seekers” | 3 | 10 | 0 | 0 | No |
@@ -2511,7 +2511,7 @@ flowchart TD
     M --> H
     classDef live fill:#e6f4ea,stroke:#137333,color:#0b4f2a
     classDef dead fill:#ffe0e0,stroke:#c00000,color:#600000
-    classDef intended fill:#fff4cc,stroke:#b58900,color:#5c4600,stroke-dasharray: 5 5
+    classDef intended fill:#fff4cc,stroke:#b58900,color:#5c4600
     class C,D,E,F,G,H,M dead
     class I,J,K intended
 ```
@@ -2561,7 +2561,7 @@ flowchart TD
     F -.-> G["Customer decides"]
     G -.-> H["No on-site booking or payment"]
     H -.-> I["Customer must arrange directly"]
-    classDef intended fill:#fff4cc,stroke:#b58900,color:#5c4600,stroke-dasharray: 5 5
+    classDef intended fill:#fff4cc,stroke:#b58900,color:#5c4600
     class A,B,C,D,E,F,G,H,I intended
 ```
 
@@ -2587,7 +2587,7 @@ These issues were directly observed on the live site or are unambiguously presen
 
 | # | Observation | Evidence | Customer impact |
 |---|---|---|---|
-| A1 | Every category page shows **“Loading...”** indefinitely. | Live site; 12-second wait; all four categories. | The customer cannot reach any activity or place. |
+| A1 | Every category page tested shows **“Loading...”** indefinitely. | Live site; Culture waited 12 seconds; Nature also tested. | The customer cannot reach any activity or place. |
 | A2 | No package can be obtained. | No booking, basket, checkout or payment control anywhere. | The platform cannot fulfil its apparent purpose. |
 | A3 | Direct category links also show **“Loading...”**. | Live site. | Shared or bookmarked category links fail. |
 | A4 | Direct activity links produce a blank page. | Live site; background error. | Shared activity links are unusable. |
@@ -2715,4 +2715,225 @@ The platform has real strengths:
 
 The content skeleton is good. The customer experience is not finished.
 
-<!-- APPEND -->
+---
+
+## 19. Glossary of Hairyblo-specific terms
+
+| Term | Meaning in Hairyblo | Where it appears |
+|---|---|---|
+| **Hairyblo** | The platform and brand name. | Everywhere |
+| **“Travel Smarter, Experience Deeper!”** | The main tagline. | Hero and contact panel |
+| **“Unveiling Travel Secrets”** | The heading for the **What We Do** section. | Home page |
+| **Destinations** | The four-category browsing area and the header dropdown. | Header and home page |
+| **Category** | One of four travel themes: **Culture and Heritage**, **Nature and Adventure**, **Urban Exploration**, **Relaxation and Wellness**. | Home and category pages |
+| **Activity** | A type of experience inside a category, such as **Hiking** or **Nightlife**. | Category pages |
+| **Place entry** | A specific place inside an activity, such as **Longonot** or **Fort Jesus**. | Activity pages |
+| **Highlight** | The card that represents a place inside an activity page. | Activity page |
+| **Location page** | The page that shows a place's practical details. | Inner page |
+| **Hack** | Informal, practical advice, often about saving money or improving the experience. | Place records |
+| **Tip** | Practical advice about timing, packing, fitness or duration. | Place records |
+| **Why visit** | The reasons the platform gives for visiting a place. | Place records |
+| **Pricings** | The label for the price section on a location page. | Location page |
+| **Entry fee** | The price a visitor pays at an attraction. | Place records |
+| **Citizens** | A lower price tier, presumably for Kenyan citizens. | Price tables |
+| **East Africans** | A middle price tier used only at **Fort Jesus**. | Fort Jesus |
+| **Non-citizens** | A higher price tier, usually in **USD**. | Price tables |
+| **Adult / Child** | Ticket types without a defined age range. | Price tables |
+| **Package** | Used for a content bundle, an entry fee or a named offer; never a purchasable Hairyblo product. | Catalogue |
+| **3 Day Package / 4 Day Package / 5 Day Package / 6 Day Package** | The four **Mt Kenya** price tiers. | Mt Kenya record |
+| **Outdoorer** | A third-party operator mentioned in the **Hacks**. | Longonot, Sleeping Warrior, Mt Kenya, My Kilimanjaro |
+| **Wildnow Foundation** | The organisation behind the social links in the contact panel. | Contact panel |
+| **KES / Ksh** | Kenyan shillings. **KES** is used in price tables; **Ksh** is used in hack text. | Price tables and hacks |
+| **USD** | US dollars, used for non-citizen prices at some places. | Price tables |
+| **“Loading...”** | The permanent message on every category page. | Category pages |
+| **See locations** | The button that would switch an activity page to its location list. | Activity page |
+| **Start your adventure** | A button that only returns to the activity description. | Activity page |
+| **View More** | The text on an activity card that would open the activity page. | Category pages |
+| **“We are blowing up the medias”** | The heading for the statistics section. | Home page |
+| **Followers / Product Design / Job Event / Brand Deals** | The four labels under the statistics counters. | Home page |
+| **Get In Touch** | The header item that scrolls to the contact form. | Header |
+| **Wildnow Foundation social links** | Facebook, Twitter/X, Instagram and YouTube profiles linked from the contact panel. | Contact panel |
+
+---
+
+## 20. Final consolidated summary
+
+### 20.1 What Hairyblo is
+
+Hairyblo is a Kenya-focused travel discovery and inspiration website. It presents four experience categories, ten activity types and thirty-three place entries, with practical detail for seven unique places. Its visual identity is dark, cinematic and editorial, built around two looping videos, large photographic tiles and yellow accents. Its promise is **“Travel Smarter, Experience Deeper!”**
+
+### 20.2 What Hairyblo offers
+
+| Offering level | What exists | What the customer can do |
+|---|---|---|
+| **Brand experience** | Home page with hero video, About, What We Do, Destinations, Stats and Contact | Read and scroll |
+| **Categories** | Four categories | Click through to a category page |
+| **Activities** | Ten activities | Not reachable; category pages show **“Loading...”** |
+| **Places** | 33 entries, 32 unique | Not reachable |
+| **Practical records** | 7 unique places with fees, timings, reasons, tips, hacks and directions | Not reachable; directions not displayed |
+| **Named packages** | 4 **Mt Kenya** tiers | Not reachable and not bookable |
+| **Third-party offers** | 4 **Outdoorer** mentions | Text only; no link or booking |
+| **Contact** | A form with **Name**, **Subject**, **Message** | Does not send |
+| **Accounts** | None | None |
+| **Checkout and payment** | None | None |
+| **Confirmation** | None | None |
+| **Support** | None | None |
+| **Policies** | None | None |
+
+### 20.3 What a customer can actually do today
+
+1. Open the home page and watch the hero video.
+2. Scroll through **About**, **What We Do**, the four category tiles, **Stats** and **Contact**.
+3. Use the header to scroll to a section.
+4. Open the **DESTINATIONS** dropdown and choose a category.
+5. See the category title, description and **“Loading...”**.
+6. Fill in the contact form and press **Submit**; the page reloads and the message is lost.
+7. Leave.
+
+That is the complete set of meaningful actions available to a customer.
+
+### 20.4 What a customer cannot do
+
+A customer cannot:
+
+- See the activity cards.
+- Reach an activity page through the interface.
+- Reach a place page through the interface.
+- See the entry fees or **Mt Kenya** tiers.
+- Read the tips, hacks or reasons to visit.
+- See the direction note.
+- Select or book a package.
+- Pay.
+- Receive a confirmation, ticket or voucher.
+- Create an account.
+- Save a place.
+- Review a place.
+- Contact Hairyblo successfully.
+- Read terms, privacy, refund or cancellation policies.
+- Get support.
+
+### 20.5 The package answer
+
+**Hairyblo does not currently offer a package that a customer can obtain.** The only package-like content is:
+
+- Four **Mt Kenya** price tiers: **3 Day Package**, **4 Day Package**, **5 Day Package**, **6 Day Package**, priced from **KES 1,290 / USD 156** to **KES 2,580 / USD 312**.
+- Four **Outdoorer** offers mentioned in **Hacks**, priced at **Ksh 4,000**, **Ksh 4,000**, **Ksh 15,000** and **Ksh 200,000**.
+- Entry fees for **Longonot**, **Sleeping Warrior**, **Mt Kenya**, **My Kilimanjaro** and **Fort Jesus**.
+- Free entry at **Nairobi contemporary art gallery** and **Ardhi gallery**.
+
+None of these can be selected, booked or paid for on Hairyblo. The package pages are not reachable, and there is no transaction capability anywhere.
+
+### 20.6 The intended path if the catalogue were available
+
+1. Choose a category.
+2. Browse activity cards.
+3. Open an activity.
+4. Press **See locations**.
+5. Choose a place.
+6. Read its fees, timings, tips, hacks and reasons to visit.
+7. Decide whether to visit.
+8. Look for a booking control.
+9. Find none.
+10. Arrange the visit independently with the venue or **Outdoorer**.
+
+Steps 1-7 are designed but not reachable. Steps 8-10 are the only real option today.
+
+### 20.7 Final assessment
+
+Hairyblo has a coherent brand, a clear category structure and a solid content skeleton for seven places. It does not have a working catalogue, a package product, a booking process, a payment process, a confirmation process, an account system, a support channel or any customer-facing policies.
+
+The platform should be understood and described as a **travel discovery showcase**, not as a place where a customer can obtain a package. Any documentation, marketing or partnership conversation that implies otherwise would overstate what the live platform currently does.
+
+The most valuable next step for a customer-facing product would be to make the existing catalogue reachable and to decide whether Hairyblo is a publisher, an agent or a booking platform. That decision determines what must be built next.
+
+---
+
+## Appendix A — Verification log
+
+The live site was inspected on 30 November 2026 at <https://hairyblo-v3.vercel.app/>. The checks below were performed in a desktop browser at 1440 × 900 and a mobile browser at 390 × 844.
+
+| # | Check | Method | Result |
+|---|---|---|---|
+| 1 | Home page loads | Open `/` | Page loads with hero video, tagline and sections |
+| 2 | Header items scroll to sections | Click each header item | **ABOUT US**, **WHAT WE DO**, **STATS**, **GET IN TOUCH** scroll correctly |
+| 3 | **DESTINATIONS** dropdown | Hover the label | Four category items appear |
+| 4 | Dropdown item opens category | Click **Culture and Heritage** | Navigates to the category page |
+| 5 | Category page content | Wait 12 seconds | Title and description appear, then **“Loading...”** remains |
+| 6 | Category pages | Test Culture and Heritage and Nature and Adventure | Both show **“Loading...”**; the same page design serves all four |
+| 7 | Direct category link | Open `/activities/culture-and-heritage` | **“Loading...”** |
+| 8 | Direct activity link | Open `/activities/culture-and-heritage/hiking` | Blank page; background error |
+| 9 | Direct place link | Open `/activities/culture-and-heritage/hiking/longonot` | Header and **“Location:”** only |
+| 10 | Unknown address | Open `/does-not-exist` | Header only; no 404 message |
+| 11 | Contact form submit | Fill all fields and press **Submit** | Page reloads to `/` with `?`; fields clear; no message |
+| 12 | Contact logo | Inspect the image | Image does not display |
+| 13 | Social icons | Inspect hero and contact links | No visible icon; clickable areas have no size |
+| 14 | Footer | Search every page | No footer displayed |
+| 15 | Desktop category headings | Measure at 1440 × 900 | **Culture and Heritage** off-screen left; **Urban Exploration** above its tile |
+| 16 | Desktop **What We Do** text | Measure at 1440 × 900 | Text clipped at the right edge |
+| 17 | Mobile menu | Tap hamburger at 390 × 844 | Menu opens as a white panel |
+| 18 | Mobile menu after selection | Tap **STATS** | Menu remains open |
+| 19 | Mobile category tiles | Measure at 390 × 844 | **Culture and Heritage** and **Nature and Adventure** occupy the same position; Culture is covered |
+| 20 | Catalogue counts | Count the content snapshot | 4 categories, 10 activities, 33 place entries, 32 unique |
+| 21 | Detailed records | Count records with fees | 8 entries, 7 unique |
+| 22 | Duplicate record | Compare titles | **Ardhi gallery** appears twice |
+| 23 | Reused images | Compare image references | **WINGTSUN KUNG FU** uses **Meditation**; **Oloolua nature trail** uses **Karura** |
+| 24 | Package tiers | Read the **Mt Kenya** record | Four tiers, each adding KES 430 / USD 52 |
+| 25 | Third-party offers | Read the **Hacks** | Four **Outdoorer** mentions, no links |
+
+---
+
+## Appendix B — Catalogue completeness
+
+| Category | Activities | Place entries | Entries with full detail | Entries with name and image only | Priced places |
+|---|---|---|---|---|---|
+| **Culture and Heritage** | 3 | 11 | 8 entries, 7 unique | 3 | 5 paid, 2 free |
+| **Nature and Adventure** | 2 | 6 | 0 | 6 | 0 |
+| **Urban Exploration** | 2 | 6 | 0 | 6 | 0 |
+| **Relaxation and Wellness** | 3 | 10 | 0 | 10 | 0 |
+| **Total** | **10** | **33** | **8 entries, 7 unique** | **25** | **5 paid, 2 free** |
+
+### Detail coverage by activity
+
+| Activity | Places | Full records | Coverage |
+|---|---|---|---|
+| **Hiking** | 4 | 4 | 100% |
+| **Museums and Galleries** | 4 | 4 (3 unique) | 100% of entries, one duplicate |
+| **Cultural Festival** | 3 | 0 | 0% |
+| **Adrenalin Activities** | 3 | 0 | 0% |
+| **Nature activities** | 3 | 0 | 0% |
+| **Hotels And Restaurants** | 3 | 0 | 0% |
+| **Nightlife** | 3 | 0 | 0% |
+| **Health Exercises** | 3 | 0 | 0% |
+| **Nature Walks** | 3 | 0 | 0% |
+| **Relaxation Activities** | 4 | 0 | 0% |
+
+### Price coverage
+
+| Place | Citizen | East African | Non-citizen | Child price | Currency |
+|---|---|---|---|---|---|
+| **Longonot** | Yes | No | Yes | Yes | KES / USD |
+| **Sleeping Warrior** | Yes | No | No | Yes | KES |
+| **Mt Kenya** | Yes | No | Yes | No | KES / USD |
+| **My Kilimanjaro** | Yes | No | Yes | Yes | KES / USD |
+| **Nairobi contemporary art gallery** | Yes | No | Yes | Yes | KES / USD |
+| **Ardhi gallery** | Yes | No | Yes | Yes | KES / USD |
+| **Fort Jesus** | Yes | Yes | Yes | Yes | KES |
+
+---
+
+## Appendix C — Limitations of this investigation
+
+1. **The live catalogue could not be exercised.** Every category page remained on **“Loading...”**, so the activity and place pages could not be reached through the interface. Their design and content are documented from the platform's own catalogue snapshot, not from a live walkthrough.
+2. **The cause of the catalogue failure was not investigated as an engineering matter.** The document records the customer-visible result only.
+3. **The activity and place pages could not be visually verified.** Their layout is described from the platform's design and content, and is labelled **“Implemented, not reachable”** wherever it appears.
+4. **No booking, payment, account or confirmation journey could be tested** because none exists.
+5. **Third-party offers were not verified with Outdoorer.** The prices and inclusions are quoted as Hairyblo states them. Their availability, accuracy and terms are unknown.
+6. **Venue prices and opening times were not independently verified.** They are documented as the platform records them, without confirming them with the venues.
+7. **The Wildnow Foundation relationship was not verified.** The social links point to Wildnow Foundation profiles; the relationship between the two organisations is not explained on Hairyblo.
+8. **Only two viewport sizes were tested:** 1440 × 900 desktop and 390 × 844 mobile. Other widths, tablets, browsers and devices may behave differently.
+9. **Search engine and social sharing appearance were not fully audited.** The browser tab title is **Hairyblo**, but the search description and social preview were not tested across platforms.
+10. **No customer data was collected or used.** The investigation was read-only and did not submit personal information.
+
+---
+
+*End of document.*
